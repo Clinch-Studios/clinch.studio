@@ -314,7 +314,7 @@ footer{padding:24px max(5vw,16px);font-size:14.5px;color:var(--soft);display:fle
       <li><b>We agree a written scope</b><span>Every page and integration listed, then work starts.</span></li>
     </ol>
     <div class="direct">
-      <div class="line"><small>Email</small><span class="val" id="mail">manavgarg650@gmail.com</span>
+      <div class="line"><small>Email</small><span class="val" id="mail">hello@clinch.studio</span>
         <span class="acts"><button class="btn lite" type="button" data-copy="mail" data-label="Copy">Copy</button></span></div>
       <div class="line"><small>Phone</small><span class="val" id="tel">+91 89582 27240</span>
         <span class="acts"><a class="btn wa" href="https://wa.me/918958227240?text=Hi%2C%20I%27d%20like%20to%20talk%20about%20a%20website%20project." target="_blank" rel="noopener">WhatsApp</a><button class="btn lite" type="button" data-copy="tel" data-label="Copy">Copy</button><a class="btn lite" href="tel:+918958227240">Call</a></span></div>
@@ -332,7 +332,7 @@ footer{padding:24px max(5vw,16px);font-size:14.5px;color:var(--soft);display:fle
     <textarea id="b-wrong" rows="3" placeholder="For example: listings are out of date and enquiries go to a shared inbox"></textarea>
     <label for="b-url">Current website, if you have one</label>
     <input id="b-url" type="url" inputmode="url" autocomplete="url" placeholder="https://">
-    <div class="row"><a class="btn go" id="b-mail" href="mailto:manavgarg650@gmail.com?subject=Website%20project">Open in email app</a><a class="btn" id="b-wa" href="https://wa.me/918958227240" target="_blank" rel="noopener">Send on WhatsApp</a><button class="btn" type="button" id="b-copy">Copy message</button></div>
+    <div class="row"><a class="btn go" id="b-mail" href="mailto:hello@clinch.studio?subject=Website%20project">Open in email app</a><a class="btn" id="b-wa" href="https://wa.me/918958227240" target="_blank" rel="noopener">Send on WhatsApp</a><button class="btn" type="button" id="b-copy">Copy message</button></div>
     <p class="note" id="b-note" role="status" aria-live="polite"></p>
   </form>
 </div></section>
@@ -480,13 +480,13 @@ const bMail=document.getElementById('b-mail'),bNote=document.getElementById('b-n
 const bLabels=['Our firm and what we sell','Who buys from us','What our current site gets wrong','Current website'];
 const bText=()=>'Hello,\n\n'+bf.map((f,i)=>f.value.trim()?bLabels[i]+': '+f.value.trim():'').filter(Boolean).join('\n\n')+'\n\nThanks';
 const bWa=document.getElementById('b-wa');
-const bSync=()=>{bWa.href='https://wa.me/918958227240?text='+encodeURIComponent(bText());bMail.href='mailto:manavgarg650@gmail.com?subject='+encodeURIComponent('Website project')+'&body='+encodeURIComponent(bText());try{localStorage.setItem('clinch-brief',JSON.stringify(bf.map(f=>f.value)))}catch{}};
+const bSync=()=>{bWa.href='https://wa.me/918958227240?text='+encodeURIComponent(bText());bMail.href='mailto:hello@clinch.studio?subject='+encodeURIComponent('Website project')+'&body='+encodeURIComponent(bText());try{localStorage.setItem('clinch-brief',JSON.stringify(bf.map(f=>f.value)))}catch{}};
 try{const saved=JSON.parse(localStorage.getItem('clinch-brief')||'null');if(Array.isArray(saved))saved.forEach((v,i)=>{if(bf[i]&&typeof v==='string')bf[i].value=v})}catch{}
 bf.forEach(f=>f.addEventListener('input',bSync));bSync();
 document.getElementById('brief').addEventListener('submit',e=>e.preventDefault());
 const bScratch=document.createElement('pre');bScratch.style.cssText='position:absolute;left:-9999px;white-space:pre-wrap';document.body.appendChild(bScratch);
 document.getElementById('b-copy').addEventListener('click',async e=>{const b=e.currentTarget;bScratch.textContent=bText();
- if(await copyText(bScratch.textContent,bScratch)){b.textContent='Copied';bNote.textContent='Paste it into an email to manavgarg650@gmail.com or a message to +91 89582 27240.'}
+ if(await copyText(bScratch.textContent,bScratch)){b.textContent='Copied';bNote.textContent='Paste it into an email to hello@clinch.studio or a message to +91 89582 27240.'}
  else{bNote.textContent='This browser blocked copying here. Use "Open in email app" instead.'}
  setTimeout(()=>{b.textContent='Copy message'},2200)});
 
@@ -504,7 +504,7 @@ const faqs=[
 document.getElementById('faqlist').innerHTML=faqs.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('');
 const ld=document.createElement('script');ld.type='application/ld+json';
 ld.textContent=JSON.stringify({'@context':'https://schema.org','@graph':[
- {'@type':'ProfessionalService',name:'Clinch',description:'Web studio for real estate and investment firms: websites, investor portals, SEO, GEO and content.',email:'manavgarg650@gmail.com',telephone:'+918958227240'},
+ {'@type':'ProfessionalService',name:'Clinch',description:'Web studio for real estate and investment firms: websites, investor portals, SEO, GEO and content.',email:'hello@clinch.studio',telephone:'+918958227240'},
  {'@type':'FAQPage',mainEntity:faqs.map(([q,a])=>({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:a}}))}]});
 document.head.appendChild(ld);
 }
