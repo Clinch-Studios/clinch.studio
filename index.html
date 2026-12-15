@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script>try{const t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch{}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Clinch: websites for property and investment firms</title>
 <meta name="claude:search" content="A web studio portfolio for real estate and portfolio management firms, drawn like an architect's drawing set. A line-drawn building elevation labels the services, a schedule of five live client websites lets you preview each one, and a spec sheet lists services from website builds and investor portals to SEO, GEO for AI search, content and compliance, and a contact section helps you draft a first message. White, graphite and cobalt blue with blueprint grids; blueprint at night.">
@@ -73,6 +74,8 @@ header nav a.cta{background:var(--field);color:#fff;border:0;font-weight:600}
   header.open nav{position:absolute;left:0;right:0;top:100%;flex-direction:column;background:var(--paper);border-bottom:2px solid var(--ink)}
   header.open nav a{display:flex;min-height:52px;padding:0 max(5vw,16px);border-left:0;border-top:1px solid var(--rule)}}
 
+.theme{display:flex;align-items:center;justify-content:center;width:64px;flex:none;background:none;border:0;border-left:1px solid var(--rule);color:var(--ink);cursor:pointer}.theme svg{width:21px;height:21px}.theme:hover{background:var(--sky)}@media(max-width:760px){.theme{width:52px}}.mark svg{flex:none}@media(max-width:420px){header .wrap{padding-inline:12px}.theme{width:44px}.menu{padding:0 12px}}@media(max-width:359px){.mark{font-size:0;gap:0;padding-right:12px}}
+.theme .sun{display:none}:root[data-theme=dark] .theme .sun{display:block}:root[data-theme=dark] .theme .moon{display:none}@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .theme .sun{display:block}:root:not([data-theme=light]) .theme .moon{display:none}}
 .hero{position:relative;isolation:isolate}
 .hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(var(--grid) 1px,transparent 1px) 0 0/44px 44px,linear-gradient(90deg,var(--grid) 1px,transparent 1px) 0 0/44px 44px,radial-gradient(ellipse 55% 65% at 74% 48%,var(--glow) 0,transparent 72%);-webkit-mask-image:radial-gradient(ellipse 75% 90% at 70% 45%,#000 35%,transparent 80%);mask-image:radial-gradient(ellipse 75% 90% at 70% 45%,#000 35%,transparent 80%)}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(24px,4vw,64px);align-items:center}
@@ -231,6 +234,7 @@ footer{padding:24px max(5vw,16px);font-size:14.5px;color:var(--soft);display:fle
     <svg viewBox="0 0 28 28" aria-hidden="true"><path d="M23 4H5v20h18" fill="none" stroke="currentColor" stroke-width="3.2"/><rect x="11" y="9.5" width="9" height="9" fill="currentColor"/></svg>Clinch</a>
   <button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
   <nav aria-label="Sections" id="nav"><a href="#work">Work</a><a href="#who">Who it's for</a><a href="#services">Services</a><a href="#process">Process</a><a href="#faq">FAQ</a><a class="cta" href="#contact">Start a project</a></nav>
+  <button class="theme" id="theme" type="button" aria-label="Switch theme"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.6A8.2 8.2 0 0 1 9.4 4a8.2 8.2 0 1 0 10.6 10.6z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
 </div></header>
 
 <main>
@@ -508,6 +512,13 @@ ld.textContent=JSON.stringify({'@context':'https://schema.org','@graph':[
  {'@type':'FAQPage',mainEntity:faqs.map(([q,a])=>({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:a}}))}]});
 document.head.appendChild(ld);
 }
+</script>
+<script>
+(()=>{const tb=document.getElementById('theme'),root=document.documentElement,dark=matchMedia('(prefers-color-scheme: dark)');
+const cur=()=>root.dataset.theme||(dark.matches?'dark':'light');
+const label=()=>{const l=cur()==='dark'?'Switch to light theme':'Switch to dark theme';tb.setAttribute('aria-label',l);tb.title=l};
+label();dark.addEventListener('change',label);
+tb.addEventListener('click',()=>{const n=cur()==='dark'?'light':'dark';root.dataset.theme=n;try{localStorage.setItem('theme',n)}catch{}label()})})();
 </script>
 </body>
 </html>
