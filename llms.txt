@@ -1,0 +1,122 @@
+# Clinch
+
+> Clinch is a design and engineering studio for growing businesses, run by Manav Garg in Delhi, India, working with clients anywhere. It designs and builds websites, web apps, client portals, automation and blockchain products, then helps people find them through SEO, GEO for AI search, blogs and newsletters.
+
+- Website: https://clinch.studio/
+- Email: hello@clinch.studio
+- Phone and WhatsApp: +91 89582 27240
+- Pricing: every project gets a fixed quote and a written scope after a first call, before any work starts.
+
+## Who runs Clinch
+
+Manav Garg, a software engineer in Delhi with nearly six years of building systems that run in production: the backend and Terminal for Issuant, DeFi vaults and a token launch for Token Metrics, and the websites around them. Clients deal with him directly, from the first call to launch and after.
+
+## What Clinch builds
+
+### Websites
+- Company websites: Clear pages on what you do, who it is for and why to choose you, that your team can edit
+- Launch and campaign pages: Product launches, preorders, waitlists and ad landing pages, tracked from click to enquiry
+- Online stores: Product pages, checkout and payments through Stripe, Razorpay or Shopify
+- Bookings and enquiries: Forms, calendars and WhatsApp buttons that send each enquiry to the right person
+- Multilingual sites: Pages in more than one language for customers in different countries
+
+### Software
+- Web apps and dashboards: Custom tools for your customers or your team, from booking systems to internal dashboards
+- Client portals: Secure logins for documents, reports, statements and onboarding
+- Integrations and automation: Your CRM, payments, email and spreadsheets connected, so work moves without copy and paste
+- Blockchain and tokenization: Smart contracts, wallets and tokenized assets, from an engineer who builds them in production
+- AI features: Assistants that answer from your own content, and AI steps inside the workflows you already have
+
+### Growth
+- SEO: Technical fixes, page structure and schema markup so Google understands what you offer and ranks it
+- GEO for AI search: Content shaped so ChatGPT, Perplexity, Gemini and Google AI Overviews can find you and quote you
+- Blogs and articles: A monthly plan of posts and guides written for search and for people, or a setup your own team can write in
+- Local search: Google Business Profile, location pages and a reviews plan, so nearby customers find you
+- Newsletters and reports: Updates sent to your list on a schedule, and a monthly report on what ranked and what brought enquiries
+
+## Recent work
+- [Issuant](https://www.issuant.com/) (Website, backend and Terminal): A platform where companies launch and run private offerings: tokenized real estate, company equity, funds and SPVs. Clinch built the website, the whole backend and the Issuant Terminal.
+- [Token Metrics](https://www.tokenmetrics.com/) (Investment research and signals): An investment research platform offering trader signals, a public track record, vaults and indices, with a paid trial.
+- [Brainwave Science](https://brainwavescience.com/) (Enterprise and government): The corporate site of a security technology company that sells to governments and large businesses.
+- [Basil Health](https://basilhealth.ai/) (Product launch and preorders): A launch site for an EEG wellness headset, built to take preorders and waitlist sign-ups before release.
+- [5th World](https://5thworld.com/) (Land and building projects): The site of a company that designs, builds and runs regenerative farms and food systems, from first idea to first harvest.
+
+## Services
+### Strategy & brand
+- Discovery and positioning: A working session on your customers, your competitors and what makes you the better choice.
+- Brand identity: Logo, colours, type and a short style guide your team and partners can follow.
+- Copywriting: Clear page copy in plain language, checked against any rules your industry has.
+- Photo and video direction: Shot lists and briefs for product, location and team shoots.
+
+### Design & build
+- Website design and build: Custom design on Next.js, WordPress or Webflow. Fast, accessible and easy for your team to edit.
+- Redesign and migration: Moving an old site to a new one with every old address redirected, to protect the search rankings you already have.
+- Web apps and dashboards: Custom tools for customers or staff, with logins, roles and the data you need.
+- Client portals: Logins, document rooms, statements, onboarding and KYC.
+- Online stores: Catalogues, checkout and payments, with orders and stock in one place.
+- Blockchain and tokenization: Smart contracts, wallets and token offerings on Ethereum and other chains.
+- Calculators and tools: Pricing, quote, ROI and eligibility tools that give a visitor a reason to get in touch.
+- Multilingual sites: Pages in more than one language for customers in different countries.
+
+### Get found
+- Technical SEO: Site speed, Core Web Vitals, crawlability, sitemaps and schema markup for your products and services.
+- Local SEO: Google Business Profile, location pages, a reviews plan and map rankings.
+- GEO for AI search: Structuring your content so ChatGPT, Perplexity, Gemini and Google AI Overviews can find it, understand it and quote it.
+- Blog and content programme: A monthly plan of articles, guides and updates, written for search and for people.
+- Newsletters: Customer updates sent on a schedule, with sign-up built into the site.
+- Paid campaign landing pages: Pages built for Google and Meta ads, tracked so you can see what each lead cost.
+
+### Convert
+- Lead capture and CRM: Enquiries sent straight to HubSpot, Salesforce, Zoho or your CRM, routed to the right person.
+- Booking: Calls, demos and appointments booked directly from the page.
+- Email follow-up: Automatic follow-up for new enquiries, sign-ups and downloads.
+- AI assistant: A site assistant that answers questions about your products, prices or process and passes warm leads to your team.
+- Analytics and reporting: GA4, Search Console and a simple dashboard showing which pages bring enquiries.
+- Conversion testing: Testing headlines, forms and layouts to find what brings more enquiries.
+
+### Trust & security
+- Accessibility: Built and checked to WCAG 2.2 AA, so people using screen readers, keyboards or zoom can use the site.
+- Privacy and consent: Cookie consent, privacy policy and data handling set up for the regions you serve.
+- Regulated industries: Disclosures, an approval step and archived page versions for finance, health and other regulated fields.
+- Security: SSL, security headers, spam protection, locked-down admin access and smart contract review.
+
+### Run
+- Hosting and care plans: Managed hosting, backups, uptime monitoring and updates.
+- Content updates: New products, team changes and page edits handled on request.
+- Monthly reports: What changed, what ranked, and how many enquiries came in.
+- Training: A walkthrough so your team can edit the site with confidence.
+
+## How a project runs
+1. Discover: A call about your customers, your offer and your competitors. You get a written scope and a fixed quote.
+2. Design: A site map or app flow, then designs of the key screens in your brand, reviewed together.
+3. Build: Development on a private preview link you can click through, with real content and working features.
+4. Launch: Speed, SEO, accessibility and security checks, redirects from any old site, analytics set up, then live.
+5. Grow: Optional monthly SEO, GEO, content and care, with a short report each month.
+
+## Questions clients ask
+### How much does a project cost?
+Every project gets a fixed quote after a first call, based on the pages, features and integrations it needs. You see the full price in a written scope before any work starts.
+
+### How long does a project take?
+The timeline is agreed in the written scope, step by step. From the build stage on you can follow progress on a private preview link.
+
+### What will it be built with?
+Websites run on Next.js, WordPress or Webflow, depending on who will edit them. Apps use Next.js, Node.js and PostgreSQL, hosted on Vercel, AWS or Cloudflare. You agree the choice before the build starts.
+
+### Can my team update the site after launch?
+Yes. Your team gets an editor for pages, products and articles, and a walkthrough so they can make changes without a developer.
+
+### Can you connect our CRM, payments or other tools?
+Yes. Enquiries can go straight to HubSpot, Salesforce, Zoho or your CRM, payments can run through Stripe or Razorpay, and most tools with an API can be connected.
+
+### What is GEO, and do I need it?
+GEO (generative engine optimization) makes your content easy for AI assistants such as ChatGPT, Perplexity, Gemini and Google AI Overviews to quote when someone asks about what you offer. It builds on SEO, so most sites start with SEO and add GEO.
+
+### Can you work with regulated businesses?
+Yes. For finance, health and other regulated fields, disclosures, an approval step before anything is published, and archived page versions can be set up so your compliance team signs off content.
+
+### What kinds of businesses do you work with?
+Any business that is growing and needs its website or software to keep up. Recent work covers private offerings, investment research, security technology, health and agriculture.
+
+### What do you need from me to start?
+A few lines on what you do, who it is for and what you need built or fixed. For a redesign, access to your current site and domain as well.
