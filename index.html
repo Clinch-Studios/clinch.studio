@@ -239,6 +239,48 @@ header nav a.cta{background:var(--field);color:#fff;border:0;font-weight:600}
 .brief .note{color:#2340d8;font-size:15px;margin-top:12px}
 .brief .note:empty{display:none}
 footer{padding:24px max(5vw,16px);font-size:14.5px;color:var(--soft);display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;border-top:2px solid var(--ink)}
+
+/* ---------- interactions ---------- */
+.tabs{position:relative}
+.tabs .glide{position:absolute;left:0;top:0;width:0;height:0;z-index:0;pointer-events:none;background:linear-gradient(120deg,light-dark(#2d4ef2,#2236b8),light-dark(#1d35c2,#16258a));transition:transform .42s cubic-bezier(.3,1.35,.5,1),width .42s cubic-bezier(.3,1.35,.5,1),height .42s cubic-bezier(.3,1.35,.5,1)}
+.tabs.glides button{position:relative;z-index:1}
+.tabs.glides button[aria-selected=true]{background:none}
+.frame{position:relative;overflow:hidden}
+.frame img{transition:opacity .45s ease,filter .45s ease}
+.frame.loading img{opacity:0;filter:blur(6px)}
+.frame.loading::after{content:"";position:absolute;left:0;right:0;top:36px;bottom:0;background:linear-gradient(100deg,var(--sky) 20%,light-dark(#f4f6ff,#24337a) 40%,var(--sky) 60%) 0 0/250% 100%;animation:shimmer 1.2s linear infinite}
+@keyframes shimmer{to{background-position:-150% 0}}
+#panel .frame{transform-style:preserve-3d;will-change:transform}
+.mag{will-change:transform}
+.btn.prog{position:relative;color:transparent!important;overflow:hidden}
+.btn.prog::before{content:"";position:absolute;left:0;top:0;bottom:0;width:0;background:currentColor;background:var(--field);animation:fill .5s ease-out forwards}
+.brief .btn.prog::before{background:#2340d8}
+.direct .btn.prog::before{background:#fff}
+@keyframes fill{to{width:100%}}
+.btn.done{animation:pop .3s ease-out}
+@keyframes pop{40%{transform:scale(1.06)}}
+.btn.hold{position:relative;overflow:hidden;isolation:isolate;user-select:none;-webkit-user-select:none;touch-action:none}
+.btn.hold::before{content:"";position:absolute;inset:0;z-index:-1;background:#ffe3dc;transform:scaleX(var(--p,0));transform-origin:left;transition:transform .15s linear}
+.btn.hold.armed::before{transition:none}
+.theme.squash svg{animation:squash .42s cubic-bezier(.3,1.4,.5,1)}
+@keyframes squash{0%{transform:scale(1)}30%{transform:scale(1.3,.62) rotate(-25deg)}65%{transform:scale(.9,1.12) rotate(8deg)}100%{transform:none}}
+.theme:active svg{transform:scale(1.15,.8)}
+@media(max-width:760px){header.open nav{animation:fromorigin .34s cubic-bezier(.2,.9,.3,1)}}
+@keyframes fromorigin{from{clip-path:circle(0 at var(--ox,85%) 0);opacity:.6}to{clip-path:circle(150% at var(--ox,85%) 0);opacity:1}}
+.fsearch{display:flex;justify-content:flex-end;margin:-6px 0 14px;max-width:900px}
+.fsearch label{display:flex;align-items:center;height:48px;width:48px;border:2px solid var(--ink);background:var(--paper);overflow:hidden;cursor:pointer;transition:width .38s cubic-bezier(.3,1.2,.5,1)}
+.fsearch svg{flex:none;width:44px;height:20px;color:var(--ink)}
+.fsearch input{flex:1;min-width:0;border:0;background:none;color:var(--ink);font:16px Archivo,sans-serif;padding:0 12px 0 0;outline:none;opacity:0;transition:opacity .2s}
+.fsearch.open label{width:min(100%,360px)}
+.fsearch.open input{opacity:1}
+.fsearch label:focus-within{outline:3px solid var(--cobalt);outline-offset:3px}
+.faq details[hidden]{display:none}
+.faq .none{padding:18px 0;color:var(--soft)}
+@media (prefers-reduced-motion:reduce){
+  .tabs .glide,.fsearch label,.frame img{transition:none}
+  .frame.loading::after,.theme.squash svg,header.open nav,.btn.done{animation:none}
+  .btn.prog::before{animation-duration:.01s}
+}
 </style>
 </head>
 <body>
@@ -256,7 +298,7 @@ footer{padding:24px max(5vw,16px);font-size:14.5px;color:var(--soft);display:fle
   <div>
     <h1>Design and engineering for growing businesses.</h1>
     <p class="sub">I design and build websites, web apps and the systems behind them: company sites and launches, client portals and dashboards, payments, automation and blockchain. Then I help people find it, with SEO, GEO for AI search, blogs and newsletters. One person handles it all, from the first call to launch and after.</p>
-    <div class="row"><a class="btn go" href="#contact">Start a project</a><a class="btn" href="#work">See recent work</a></div>
+    <div class="row"><a class="btn go mag" href="#contact">Start a project</a><a class="btn" href="#work">See recent work</a></div>
     <dl>
       <div><dt>Websites</dt><dd>Company sites, launches and online stores</dd></div>
       <div><dt>Software</dt><dd>Web apps, portals, automation, blockchain and AI</dd></div>
@@ -365,6 +407,7 @@ footer{padding:24px max(5vw,16px);font-size:14.5px;color:var(--soft);display:fle
 
 <section class="band" id="faq"><div class="wrap">
   <div class="intro"><h2>Questions clients ask</h2><p>Short answers to what people usually ask before a first call.</p></div>
+  <div class="fsearch"><label for="faq-q" title="Search questions"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><input id="faq-q" type="search" placeholder="Search questions" aria-label="Search questions" autocomplete="off"></label></div>
   <div class="faq" id="faqlist">
     <details><summary>How much does a project cost?</summary><p>Every project gets a fixed quote after a first call, based on the pages, features and integrations it needs. You see the full price in a written scope before any work starts.</p></details>
     <details><summary>How long does a project take?</summary><p>The timeline is agreed in the written scope, step by step. From the build stage on you can follow progress on a private preview link.</p></details>
@@ -406,7 +449,7 @@ footer{padding:24px max(5vw,16px);font-size:14.5px;color:var(--soft);display:fle
     <textarea id="b-wrong" rows="3" placeholder="For example: online booking, and a site that is quick to update"></textarea>
     <label for="b-url">Current website, if you have one</label>
     <input id="b-url" type="url" inputmode="url" autocomplete="url" placeholder="https://">
-    <div class="row"><a class="btn go" id="b-mail" href="mailto:hello@clinch.studio?subject=New%20project">Open in email app</a><a class="btn" id="b-wa" href="https://wa.me/918958227240" target="_blank" rel="noopener">Send on WhatsApp</a><button class="btn" type="button" id="b-copy">Copy message</button></div>
+    <div class="row"><a class="btn go" id="b-mail" href="mailto:hello@clinch.studio?subject=New%20project">Open in email app</a><a class="btn" id="b-wa" href="https://wa.me/918958227240" target="_blank" rel="noopener">Send on WhatsApp</a><button class="btn" type="button" id="b-copy">Copy message</button><button class="btn hold" type="button" id="b-clear" aria-label="Clear draft: press and hold">Hold to clear</button></div>
     <p class="note" id="b-note" role="status" aria-live="polite"></p>
   </form>
 </div></section>
@@ -469,6 +512,86 @@ const cur=()=>root.dataset.theme||(dark.matches?'dark':'light');
 const label=()=>{const l=cur()==='dark'?'Switch to light theme':'Switch to dark theme';tb.setAttribute('aria-label',l);tb.title=l};
 label();dark.addEventListener('change',label);
 tb.addEventListener('click',()=>{const n=cur()==='dark'?'light':'dark';root.dataset.theme=n;try{localStorage.setItem('theme',n)}catch{}label()})})();
+</script>
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches,fine=matchMedia('(pointer: fine)').matches;
+
+/* toggle squash */
+const tb=document.getElementById('theme');
+tb.addEventListener('click',()=>{if(reduce)return;tb.classList.remove('squash');void tb.offsetWidth;tb.classList.add('squash')});
+tb.addEventListener('animationend',()=>tb.classList.remove('squash'));
+
+/* tap pill glide on the project tabs */
+const tabs=document.getElementById('tabs'),glide=document.createElement('span');
+glide.className='glide';glide.setAttribute('aria-hidden','true');tabs.prepend(glide);tabs.classList.add('glides');
+const place=()=>{const b=tabs.querySelector('[aria-selected=true]');if(!b)return;
+  glide.style.transform=`translate(${b.offsetLeft}px,${b.offsetTop}px)`;glide.style.width=b.offsetWidth+'px';glide.style.height=b.offsetHeight+'px'};
+place();addEventListener('resize',place);
+new MutationObserver(place).observe(tabs,{attributes:true,subtree:true,attributeFilter:['aria-selected']});
+if(document.fonts)document.fonts.ready.then(place);
+
+/* skeleton handoff on project screenshots */
+document.querySelectorAll('#panel .frame img').forEach(img=>{
+  if(img.complete&&img.naturalWidth)return;const f=img.closest('.frame');f.classList.add('loading');
+  const done=()=>f.classList.remove('loading');img.addEventListener('load',done,{once:true});img.addEventListener('error',done,{once:true})});
+
+/* velocity tilt on the project screenshot */
+if(fine&&!reduce){
+  let vx=0,vy=0,rx=0,ry=0,lx=null,ly=null,lt=0,raf=0;
+  const tick=()=>{rx+=(vy-rx)*.12;ry+=(vx-ry)*.12;vx*=.88;vy*=.88;
+    const f=document.querySelector('#panel .pane.on .frame');if(f)f.style.transform=`perspective(900px) rotateX(${(-rx).toFixed(2)}deg) rotateY(${ry.toFixed(2)}deg)`;
+    if(Math.abs(rx)+Math.abs(ry)+Math.abs(vx)+Math.abs(vy)>.02)raf=requestAnimationFrame(tick);else{raf=0;if(f)f.style.transform=''}};
+  document.getElementById('panel').addEventListener('pointermove',e=>{
+    if(!e.target.closest('.frame'))return;const t=e.timeStamp;
+    if(lx!==null&&t>lt){const dt=t-lt;vx=Math.max(-6,Math.min(6,(e.clientX-lx)/dt*4));vy=Math.max(-6,Math.min(6,(e.clientY-ly)/dt*4))}
+    lx=e.clientX;ly=e.clientY;lt=t;if(!raf)raf=requestAnimationFrame(tick)});
+  document.getElementById('panel').addEventListener('pointerleave',()=>{lx=null;vx=vy=0});
+}
+
+/* magnetic button */
+if(fine&&!reduce)document.querySelectorAll('.mag').forEach(b=>{
+  b.style.transition='transform .35s cubic-bezier(.3,1.4,.5,1)';
+  addEventListener('pointermove',e=>{const r=b.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height/2,dx=e.clientX-cx,dy=e.clientY-cy;
+    const near=Math.abs(dx)<r.width/2+60&&Math.abs(dy)<r.height/2+50;
+    b.style.transform=near?`translate(${(dx*.18).toFixed(1)}px,${(dy*.28).toFixed(1)}px)`:''},{passive:true})});
+
+/* button to progress on the copy buttons */
+document.querySelectorAll('[data-copy],#b-copy').forEach(b=>b.addEventListener('click',()=>{
+  b.classList.remove('done');b.classList.add('prog');
+  setTimeout(()=>{b.classList.remove('prog');if(!reduce)b.classList.add('done')},reduce?0:500)}));
+
+/* origin-aware mobile menu */
+const menu=document.getElementById('menu'),nav=document.getElementById('nav');
+menu.addEventListener('click',()=>{const m=menu.getBoundingClientRect(),n=document.querySelector('header').getBoundingClientRect();
+  nav.style.setProperty('--ox',(m.left+m.width/2-n.left)+'px')},true);
+
+/* hold to clear the draft message */
+const clear=document.getElementById('b-clear'),fields=['b-what','b-who','b-wrong','b-url'].map(id=>document.getElementById(id)),bn=document.getElementById('b-note');
+if(clear){let t0=0,raf2=0;const HOLD=900;
+  const stop=()=>{cancelAnimationFrame(raf2);raf2=0;clear.classList.remove('armed');clear.style.setProperty('--p',0)};
+  const step=now=>{const p=Math.min(1,(now-t0)/HOLD);clear.style.setProperty('--p',p);
+    if(p<1){raf2=requestAnimationFrame(step);return}
+    stop();fields.forEach(f=>{f.value='';f.dispatchEvent(new Event('input',{bubbles:true}))});
+    try{localStorage.removeItem('clinch-brief')}catch{}bn.textContent='Draft cleared.';fields[0].focus()};
+  const start=e=>{if(e.type==='keydown'&&e.key!==' '&&e.key!=='Enter')return;if(e.repeat||raf2)return;e.preventDefault();
+    if(!fields.some(f=>f.value.trim())){bn.textContent='Nothing to clear yet.';return}
+    bn.textContent='Keep holding to clear your draft.';t0=performance.now();clear.classList.add('armed');raf2=requestAnimationFrame(step)};
+  clear.addEventListener('pointerdown',start);clear.addEventListener('keydown',start);
+  ['pointerup','pointerleave','pointercancel','keyup','blur'].forEach(ev=>clear.addEventListener(ev,()=>{if(raf2){stop();bn.textContent=''}}));
+  clear.addEventListener('click',e=>e.preventDefault())}
+
+/* search expand for the FAQ */
+const fs=document.querySelector('.fsearch'),q=document.getElementById('faq-q'),items=[...document.querySelectorAll('#faqlist details')],none=document.createElement('p');
+none.className='none';none.textContent='No questions match that. Ask it directly in the message box below.';none.hidden=true;document.getElementById('faqlist').append(none);
+fs.querySelector('label').addEventListener('click',()=>{fs.classList.add('open');q.focus()});
+q.addEventListener('focus',()=>fs.classList.add('open'));
+q.addEventListener('blur',()=>{if(!q.value)fs.classList.remove('open')});
+q.addEventListener('input',()=>{const v=q.value.trim().toLowerCase();let n=0;
+  items.forEach(d=>{const hit=!v||d.textContent.toLowerCase().includes(v);d.hidden=!hit;if(hit)n++;if(v&&hit)d.open=true;if(!v)d.open=false});
+  none.hidden=n>0});
+q.addEventListener('keydown',e=>{if(e.key==='Escape'){q.value='';q.dispatchEvent(new Event('input'));q.blur()}});
+})();
 </script>
 </body>
 </html>
