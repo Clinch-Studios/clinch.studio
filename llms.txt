@@ -109,20 +109,23 @@ Every project gets a fixed quote after a first call, based on the pages or scree
 ### How long does a project take?
 The timeline is agreed in the written scope, step by step. From the build stage on you can follow progress on a private preview link, or through TestFlight for iPhone, iPad and Mac apps.
 
+### What do you need from me to start?
+A few lines on what you do, who it is for and what you need built or fixed. For a redesign, access to your current site and domain as well.
+
 ### What will it be built with?
 Websites run on Next.js, WordPress or Webflow, depending on who will edit them. Web apps use Next.js, Node.js and PostgreSQL, hosted on Vercel, AWS or Cloudflare. iPhone, iPad and Mac apps are built in Xcode with Swift and SwiftUI. You agree the choice before the build starts.
-
-### Do you build mobile apps?
-Yes, for iPhone and iPad, and for Mac too. You try test builds through TestFlight, then the app goes to App Store review. Our own iPhone app, Sorted, is coming to the App Store.
 
 ### Do I need an app or a website?
 Start with a website or a web app, unless you need the camera, photos, notifications, offline use or a place on the App Store. If you need one of those, an app is worth it.
 
-### Who owns the app and the App Store account?
-You do. The app is published under your own Apple account, so it stays in your name.
-
 ### Can my team update the site after launch?
 Yes. Your team gets an editor for pages, products and articles, and a walkthrough so they can make changes without a developer.
+
+### Do you build mobile apps?
+Yes, for iPhone and iPad, and for Mac too. You try test builds through TestFlight, then the app goes to App Store review. Our own iPhone app, Sorted, is coming to the App Store.
+
+### Who owns the app and the App Store account?
+You do. The app is published under your own Apple account, so it stays in your name.
 
 ### Can you connect our CRM, payments or other tools?
 Yes. Enquiries can go straight to HubSpot, Salesforce, Zoho or your CRM, payments can run through Stripe or Razorpay, and most tools with an API can be connected.
@@ -135,6 +138,3 @@ Yes. For finance, health and other regulated fields, disclosures, an approval st
 
 ### What kinds of businesses do you work with?
 Any business that is growing and needs its website, app or software to keep up. Recent work covers private offerings, investment research, security technology, health and agriculture.
-
-### What do you need from me to start?
-A few lines on what you do, who it is for and what you need built or fixed. For a redesign, access to your current site and domain as well.
