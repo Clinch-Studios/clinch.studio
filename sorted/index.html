@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script>try{const t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch{}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sorted: clean up iPhone photos and keep the best</title>
 <meta name="description" content="Clear near-identical photos, old screenshots and blurry shots, and turn trips into reels, all on your iPhone. No account, no tracking. Coming to the App Store.">
@@ -20,11 +21,14 @@
 <meta property="og:image:alt" content="Sorted: Keep the best of it. Eight sunset photos in a row, with one chosen.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@keepsorted">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "@id": "https://clinch.studio/sorted/#app", "name": "Sorted", "slogan": "Keep the best of it.", "url": "https://clinch.studio/sorted/", "image": "https://clinch.studio/sorted/media/share.jpg", "operatingSystem": "iOS 18 or later", "applicationCategory": "MultimediaApplication", "description": "Clean up near-identical photos, old screenshots and blurry shots, and turn trips into reels. It all happens on your iPhone. Coming to the App Store.", "featureList": ["Finds near-identical photos and suggests the best one", "Lists old screenshots", "Finds blurry, dark and accidental shots", "Finds trips and picks a varied set of photos and clips", "Crops for posts and stories", "Makes albums, carousels and reels", "Matches the pace of another reel", "Lock with Face ID", "Works on the iPhone, with no account, server or tracking"], "sameAs": ["https://www.instagram.com/keepsorted/", "https://x.com/keepsorted"], "publisher": {"@id": "https://clinch.studio/#org"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "When can I get it?", "acceptedAnswer": {"@type": "Answer", "text": "Soon. It's coming to the App Store, and @keepsorted on Instagram and X will say so first."}}, {"@type": "Question", "name": "Which iPhones does it work on?", "acceptedAnswer": {"@type": "Answer", "text": "Any iPhone with iOS 18 or later."}}, {"@type": "Question", "name": "Does Sorted ever delete a photo by itself?", "acceptedAnswer": {"@type": "Answer", "text": "No. It suggests, you choose, and iOS asks you to confirm before anything goes."}}, {"@type": "Question", "name": "What if I use iCloud Photos?", "acceptedAnswer": {"@type": "Answer", "text": "Photos you delete with Sorted are deleted from your other devices too, just as they are when you use the Photos app."}}, {"@type": "Question", "name": "I deleted a photo by mistake", "acceptedAnswer": {"@type": "Answer", "text": "Open Photos, go to Recently Deleted, choose the photo and tap Recover. Photos wait there for up to 30 days."}}, {"@type": "Question", "name": "Sorted doesn't show all my photos", "acceptedAnswer": {"@type": "Answer", "text": "You may have given it only some of them. Go to Settings > Privacy & Security > Photos > Sorted and choose Full Access."}}, {"@type": "Question", "name": "Will a scan go on if I leave the app?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, on iOS 26 or later, and Sorted sends a notification when it's done. On older versions it goes on for about half a minute, then waits until you're back. Closing Sorted in the app switcher ends the scan."}}, {"@type": "Question", "name": "Where do my photos go?", "acceptedAnswer": {"@type": "Answer", "text": "Nowhere. Sorted has no server and no code that connects to the internet. The privacy policy has the details."}}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","@id":"https://clinch.studio/sorted/#app","name":"Sorted","url":"https://clinch.studio/sorted/","image":"https://clinch.studio/shots/sorted.jpg","description":"Clinch's own iPhone app. It finds near-identical photos and suggests the best one, lists old screenshots and blurry shots, and picks a varied set from a trip to make carousels and reels. Coming to the App Store.","applicationCategory":"MultimediaApplication","operatingSystem":"iOS 18 or later","sameAs":["https://www.instagram.com/keepsorted/","https://x.com/keepsorted"],"featureList":["Finds near-identical photos and suggests the best one","Lists old screenshots and blurry shots","Picks a varied set of photos from a trip","Makes carousels and reels","All the AI runs on the iPhone","No account, no server and no tracking"],"author":{"@id":"https://clinch.studio/#founder"},"publisher":{"@id":"https://clinch.studio/#org"},"slogan":"Keep the best of it."},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"When can I get it?","acceptedAnswer":{"@type":"Answer","text":"Soon. It's coming to the App Store, and @keepsorted on Instagram and X will say so first."}},{"@type":"Question","name":"Which iPhones does it work on?","acceptedAnswer":{"@type":"Answer","text":"Any iPhone with iOS 18 or later."}},{"@type":"Question","name":"Does Sorted ever delete a photo by itself?","acceptedAnswer":{"@type":"Answer","text":"No. It suggests, you choose, and iOS asks you to confirm before anything goes."}},{"@type":"Question","name":"What if I use iCloud Photos?","acceptedAnswer":{"@type":"Answer","text":"Photos you delete with Sorted are deleted from your other devices too, just as they are when you use the Photos app."}},{"@type":"Question","name":"I deleted a photo by mistake","acceptedAnswer":{"@type":"Answer","text":"Open Photos, go to Recently Deleted, choose the photo and tap Recover. Photos wait there for up to 30 days."}},{"@type":"Question","name":"Sorted doesn't show all my photos","acceptedAnswer":{"@type":"Answer","text":"You may have given it only some of them. Go to Settings > Privacy & Security > Photos > Sorted and choose Full Access."}},{"@type":"Question","name":"Will a scan go on if I leave the app?","acceptedAnswer":{"@type":"Answer","text":"Yes, on iOS 26 or later, and Sorted sends a notification when it's done. On older versions it goes on for about half a minute, then waits until you're back. Closing Sorted in the app switcher ends the scan."}},{"@type":"Question","name":"Where do my photos go?","acceptedAnswer":{"@type":"Answer","text":"Nowhere. Sorted has no server and no code that connects to the internet. The privacy policy has the details."}}]}]}</script>
+<link rel="preload" href="../fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 @font-face{font-family:Archivo;src:url(../fonts/archivo-latin.woff2) format("woff2");font-weight:300 800;font-stretch:62% 125%;font-display:swap}
 :root{color-scheme:light dark;--ink:#18140f;--orange:#ff6a2b;--cream:#ffe8d2;--rust:#c2400d;--edge:max(clamp(1.25rem,4.5vw,4rem),calc((100vw - 75rem)/2))}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box}
+::selection{background:#ffc76b;color:#18140f}.hot ::selection{background:#18140f;color:#ffe8d2}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{margin:0;font:1.0625rem/1.55 -apple-system,BlinkMacSystemFont,Archivo,system-ui,sans-serif;background:var(--ink);overflow-wrap:break-word}
 img,video{display:block;max-width:100%;height:auto}
@@ -43,11 +47,12 @@ a:hover{text-decoration-thickness:2px}
 .dark{--bg:light-dark(#18140f,#0c0907);--fg:#ffe8d2;--soft:#c5b4a4;--line:#41362c}
 .hot{--bg:#ff6a2b;--fg:#18140f;--soft:#2e1c10;--line:#c94a14}
 .paper,.warm,.dark,.hot{background:var(--bg);color:var(--fg)}
-.part{padding:clamp(4.5rem,9vw,8rem) var(--edge)}
-h1,h2{font-weight:700;letter-spacing:-.035em;line-height:.98;text-wrap:balance}
-h1{font-size:clamp(3.1rem,9.3vw,7.6rem)}
-h2{font-size:clamp(2.35rem,5.4vw,4.25rem)}
-h3{font-size:clamp(1.6rem,2.8vw,2.25rem);font-weight:700;letter-spacing:-.025em;line-height:1.08;text-wrap:balance}
+.part{padding:clamp(3rem,5.6vw,5rem) var(--edge)}
+h1,h2,h3,.missed span{font-family:Archivo,"Helvetica Neue",Arial,sans-serif;font-stretch:125%}
+h1,h2{font-weight:700;letter-spacing:-.02em;line-height:1.06;text-wrap:balance}
+h1{font-size:clamp(2.6rem,7vw,5.5rem)}
+h2{font-size:clamp(1.85rem,3.7vw,2.9rem)}
+h3{font-size:clamp(1.3rem,2.1vw,1.65rem);font-weight:700;letter-spacing:-.01em;line-height:1.15;text-wrap:balance}
 .lead{font-size:clamp(1.15rem,1.7vw,1.4rem);line-height:1.42;max-width:36em;margin-top:1.4rem;text-wrap:pretty}
 .points{margin-top:2.5rem;max-width:36rem}
 .points dt{font-weight:650;font-size:1.125rem;letter-spacing:-.01em}
@@ -55,8 +60,10 @@ h3{font-size:clamp(1.6rem,2.8vw,2.25rem);font-weight:700;letter-spacing:-.025em;
 .points dd:last-child{margin-bottom:0}
 
 /* Top */
-header{display:flex;align-items:center;gap:1.75rem;padding:1.25rem var(--edge)}
-.name{display:flex;align-items:center;gap:.6rem;font-size:1.3rem;font-weight:700;letter-spacing:-.03em;text-decoration:none;margin-right:auto;min-height:44px}
+header{display:flex;align-items:center;gap:1.1rem;padding:1.25rem var(--edge)}
+.name{display:flex;align-items:center;gap:.6rem;font-size:1.3rem;font-weight:700;letter-spacing:-.03em;text-decoration:none;min-height:44px}
+.by{display:flex;align-items:center;gap:.45rem;min-height:44px;margin-right:auto;padding-left:1.1rem;font-weight:600;text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 50%/1.5px 22px no-repeat}
+.by svg{width:20px;height:20px}.by:hover{text-decoration:underline}
 .name svg{width:42px;height:32px}
 header nav{display:flex;gap:1.6rem}
 header nav a{text-decoration:none;font-weight:550;display:flex;align-items:center;min-height:44px}
@@ -91,41 +98,44 @@ header nav a:hover{text-decoration:underline}
 .result .btn:hover{background:#a5340a}
 
 /* The app on a phone */
-.phone{position:relative;width:min(100%,20.5rem);margin-inline:auto}
-.phone video,.phone img{width:100%;aspect-ratio:640/1390;border:9px solid #060504;border-radius:3.1rem;background:#fff;box-shadow:0 0 0 1px light-dark(#8a7b6e,#5a4e43),0 26px 50px -22px rgb(24 12 0/.55);object-fit:cover}
+.phone{position:relative;width:min(100%,16.5rem);margin-inline:auto}
+.phone video,.phone img{width:100%;aspect-ratio:640/1390;border:7px solid #060504;border-radius:2.5rem;background:#fff;box-shadow:0 0 0 1px light-dark(#8a7b6e,#5a4e43),0 26px 50px -22px rgb(24 12 0/.55);object-fit:cover}
 .play{position:absolute;right:-.4rem;bottom:-.4rem;width:48px;height:48px;border-radius:50%;border:2px solid var(--cream);background:var(--ink);color:var(--cream);display:grid;place-items:center;cursor:pointer;padding:0}
+.play[hidden]{display:none}
 .play svg{width:18px;height:18px;fill:currentColor}
 .play .p,.play[aria-pressed=true] .s{display:none}
 .play[aria-pressed=true] .p{display:block}
 .two{display:grid;gap:3.5rem clamp(2.5rem,7vw,7rem);align-items:center}
-@media(min-width:56rem){.two{grid-template-columns:minmax(0,1fr) minmax(0,25rem)}.two.flip{grid-template-columns:minmax(0,27rem) minmax(0,1fr)}.two.flip .show{order:-1}}
+@media(min-width:56rem){.two{grid-template-columns:minmax(0,1fr) minmax(0,22.5rem)}.two.flip{grid-template-columns:minmax(0,22.5rem) minmax(0,1fr)}.two.flip .show{order:-1}}
 
-.alike{width:100%;max-width:36rem;border-collapse:collapse;margin-top:2.25rem;text-align:left}
-.alike caption{text-align:left;color:var(--soft);padding-bottom:.6rem}
+.alike{width:100%;border-collapse:collapse;text-align:left}
 .alike th,.alike td{padding:.65rem 0;border-top:1px solid var(--line);vertical-align:top}
 .alike th{font-weight:600;padding-right:1rem}
 .alike td{color:var(--soft)}
 
-.cards{position:relative;width:min(100%,27rem);margin-inline:auto}
+.cards{position:relative;width:min(100%,22.5rem);margin-inline:auto}
 #screenshots{overflow-x:clip}
 .cards>img{position:absolute;width:44%;border-radius:1.4rem;box-shadow:0 14px 34px -16px rgb(24 12 0/.5)}
 .cards>img:nth-of-type(1){left:-3%;top:7%;rotate:-9deg}
 .cards>img:nth-of-type(2){right:-3%;top:22%;rotate:8deg}
 .cards>img:nth-of-type(3){left:-5%;bottom:9%;rotate:6deg}
-.cards .phone{width:min(78%,19.5rem)}
+.cards .phone{width:min(74%,16rem)}
 
 .missed{display:grid;grid-template-columns:1.2fr .8fr 1fr;gap:3px}
-.missed li{position:relative;height:clamp(210px,34vw,460px);overflow:hidden}
+.missed li{position:relative;height:clamp(150px,22vw,300px);overflow:hidden}
 .missed img{width:100%;height:100%;object-fit:cover}
-.missed span{position:absolute;left:clamp(.8rem,2vw,1.75rem);right:.8rem;bottom:clamp(.8rem,2vw,1.5rem);font-size:clamp(1.2rem,3vw,2.4rem);line-height:1.02;font-weight:700;letter-spacing:-.03em;color:#fff;text-shadow:0 1px 14px rgb(0 0 0/.65)}
-@media(min-width:56rem){.after{padding-top:5rem}.after .show{margin-top:-13rem;position:relative}.missed li:last-child span{bottom:auto;top:clamp(.8rem,2vw,1.5rem)}}
+.missed li::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 35%,rgb(12 8 4/.62))}
+@media(min-width:56rem){.missed li:last-child::after{background:linear-gradient(rgb(12 8 4/.55),transparent 60%)}}
+.missed span{position:absolute;left:clamp(.8rem,2vw,1.75rem);right:.8rem;bottom:clamp(.8rem,2vw,1.5rem);z-index:1;font-size:clamp(1.05rem,2.1vw,1.75rem);line-height:1.1;font-weight:700;color:#fff;text-shadow:0 1px 14px rgb(0 0 0/.65)}
+@media(min-width:56rem){.after{padding-top:3.5rem}.after .show{margin-top:-8rem;position:relative;z-index:1}.missed li:last-child span{bottom:auto;top:clamp(.8rem,2vw,1.5rem)}}
 
-.more{display:grid;gap:0 clamp(2rem,5vw,4.5rem);grid-template-columns:repeat(auto-fit,minmax(min(100%,17.5rem),1fr));max-width:none;margin-top:clamp(3rem,6vw,5rem)}
+.more{display:grid;gap:0 clamp(2rem,5vw,4.5rem);grid-template-columns:repeat(auto-fit,minmax(min(100%,13.75rem),1fr));max-width:none;margin-top:clamp(2rem,4vw,3rem)}
 .more>div{border-top:1px solid var(--line);padding:1.1rem 0 1.6rem}
 .more dd{margin-bottom:0}
 
 /* Shapes */
 .shapes{padding-top:0}
+#shapes>.lead{margin-top:.9rem}
 .seg{display:inline-flex;margin-top:2rem;padding:3px;border-radius:99px;background:light-dark(#efe8e1,#2a221b)}
 .seg label{position:relative;cursor:pointer}
 .seg span{display:flex;align-items:center;min-height:44px;padding:0 1.15rem;border-radius:99px;font-weight:600}
@@ -133,33 +143,34 @@ header nav a:hover{text-decoration:underline}
 .seg :checked+span{background:light-dark(#18140f,#ffe8d2);color:light-dark(#fff,#18140f)}
 .seg :focus-visible+span{outline:3px solid var(--fg);outline-offset:3px}
 .row{display:flex;gap:1rem;overflow-x:auto;margin:1.75rem calc(var(--edge)*-1) 0;padding:4px var(--edge) 1rem;scroll-snap-type:x proximity;scroll-padding:var(--edge)}
-.row li{position:relative;flex:none;height:clamp(280px,38vw,470px);aspect-ratio:4/3;overflow:hidden;border-radius:.75rem;scroll-snap-align:start;transition:aspect-ratio .45s cubic-bezier(.2,.8,.2,1)}
-.row img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .3s}
-.row img:first-child{opacity:1}
+.row li{position:relative;flex:none;height:clamp(230px,27vw,340px);aspect-ratio:4/3;overflow:hidden;border-radius:.75rem;scroll-snap-align:start;transition:aspect-ratio .45s cubic-bezier(.2,.8,.2,1)}
+.row img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .3s}
+.row .post,.row .story{display:none}
 .shapes:has(#post:checked) li{aspect-ratio:4/5}
 .shapes:has(#story:checked) li{aspect-ratio:9/16}
-.shapes:has(#post:checked) .post,.shapes:has(#story:checked) .story{opacity:1}
+.shapes:has(#post:checked) .post,.shapes:has(#story:checked) .story{display:block}
+@starting-style{.row .post,.row .story{opacity:0}}
 .note{color:var(--soft);max-width:44em;margin-top:.75rem;text-wrap:pretty}
 
 /* Reel */
-.film{position:relative;width:min(100%,24rem);margin-inline:auto}
+.film{position:relative;width:min(100%,17.5rem);margin-inline:auto}
 .film video{width:100%;aspect-ratio:9/16;border-radius:1.5rem;background:var(--ink);object-fit:cover}
 .film p{margin-top:1rem;font-weight:550;padding-right:3.5rem}
 .film .play{right:1rem;bottom:auto;top:1rem}
 .letters{display:flex;flex-wrap:wrap;gap:.2rem 1.3rem;font-size:1.35rem;line-height:1.5;color:var(--fg)}
-.match{border-top:2px solid var(--fg);margin-top:clamp(3.5rem,7vw,6rem);padding-top:2rem}
+.match{border-top:2px solid var(--fg);margin-top:clamp(2.5rem,4.5vw,4rem);padding-top:1.75rem}
 .steps{display:grid;gap:1.25rem clamp(2rem,5vw,4rem);grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));margin-top:1.75rem;counter-reset:s}
 .steps li{counter-increment:s;padding-left:2.4rem;position:relative}
 .steps li::before{content:counter(s);position:absolute;left:0;top:.05rem;width:1.7rem;height:1.7rem;border-radius:50%;background:var(--ink);color:var(--cream);font-weight:700;font-size:.95rem;display:grid;place-items:center}
 .pace{margin-top:2.5rem;display:grid;gap:.5rem}
 .pace p{font-weight:600}
 .pace p+div+p{margin-top:.9rem}
-.pace div{display:flex;gap:4px;height:clamp(64px,10vw,130px)}
+.pace div{display:flex;gap:4px;height:clamp(52px,6.5vw,84px)}
 .pace span{flex:var(--n) 1 0;min-width:0;background:var(--ink);border-radius:6px}
 .pace .yours span{background:var(--i) center/cover}
 
 /* Private */
-.say{font-size:clamp(3rem,10.5vw,9rem);font-weight:700;letter-spacing:-.045em;line-height:.94}
+.say{font-size:clamp(2.1rem,6.4vw,5rem);line-height:1.04}
 .say span{display:block}
 
 .small{columns:2;column-gap:clamp(2rem,6vw,5rem);margin-top:2.5rem;font-size:1.15rem}
@@ -185,34 +196,47 @@ footer ul{display:flex;flex-wrap:wrap;gap:.1rem 1.6rem}
 footer li a,.go a:not(.btn),.solo a{display:inline-flex;align-items:center;min-height:44px;min-width:24px}
 footer p{margin-top:.75rem}
 
-@media(max-width:44rem){header{gap:.5rem}header nav{gap:1.1rem}header nav a:nth-child(-n+2){display:none}.missed{grid-template-columns:1fr 1fr}.missed li:first-child{grid-column:1/-1}.band{height:340px}.band i{width:26px;height:26px;bottom:.75rem}.band label:has(:checked){flex-grow:4.5}.result .btn{width:100%}.play{right:-.2rem}}
+@media(max-width:44rem){header{gap:.5rem}header nav{gap:1.1rem}header nav a:nth-child(-n+3){display:none}.missed{grid-template-columns:1fr 1fr}.missed li:first-child{grid-column:1/-1}.band{height:340px}.band i{width:26px;height:26px;bottom:.75rem}.band label:has(:checked){flex-grow:4.5}.result .btn{width:100%}.play{right:-.2rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
 @media print{.play,.result{display:none}}
+
+/* Folded lists: the first one is open, the arrow opens the rest. */
+.folds{margin-top:1.75rem;max-width:36rem}
+.folds summary{min-height:50px;padding:.5rem 0;font-size:1.0938rem}
+.folds details>div{padding:0 2.5rem 1.1rem 0;color:var(--soft);text-wrap:pretty}
+.rest{max-width:none;margin-top:0;border-bottom:1px solid var(--line)}
+.rest .small{margin-top:0;padding-bottom:.75rem}.rest .small li:first-child{border-top:0}
+summary::after{transition:rotate .3s cubic-bezier(.3,1.3,.5,1),translate .3s}
+@media(hover:hover){summary:hover{text-decoration:underline;text-underline-offset:.25em;text-decoration-thickness:1px}}
+@supports selector(::details-content){@media(prefers-reduced-motion:no-preference){details{interpolate-size:allow-keywords}details::details-content{block-size:0;overflow:clip;transition:block-size .3s cubic-bezier(.2,.8,.2,1),content-visibility .3s allow-discrete}details[open]::details-content{block-size:auto}}}
+@media(min-width:56rem){.asks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(2rem,5vw,4.5rem);align-items:start}.asks details:nth-last-child(2){border-bottom:1px solid var(--line)}}
+@media(max-width:44rem){.phone{width:min(72%,16.5rem)}.cards{width:min(100%,20rem)}.film{width:min(68%,16rem)}.film p{padding-right:0}.two{gap:2.25rem}.name svg{width:36px;height:28px}header{gap:.8rem}.by{padding-left:.8rem}.end svg{width:9rem}.end{gap:2rem}}
 </style>
 </head>
 <body>
 <a class="skip" href="#similar">Skip to what it does</a>
 <header class="hot">
   <a class="name" href="./"><svg viewBox="0 0 42 32" aria-hidden="true"><path d="M1 15a14 14 0 0 1 28 0z" fill="#18140f"/><path d="M12 17a14 14 0 0 0 28 0z" fill="#ffe8d2"/></svg>Sorted</a>
+  <a class="by" href="../"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M23 4H5v20h18" fill="none" stroke="currentColor" stroke-width="3.2"/><rect x="11" y="9.5" width="9" height="9" fill="currentColor"/></svg>By Clinch</a>
   <nav aria-label="On this page"><a href="#similar">Clean up</a><a href="#trips">Trips</a><a href="#private">Privacy</a><a href="#help">Help</a></nav>
 </header>
 <main>
 <section class="hot open">
   <h1>Keep the best of it.</h1>
   <p class="lead">Eight photos of one sunset, and you only need one. Sorted finds sets like this on your iPhone and suggests which to keep. Try it below.</p>
-  <div class="go"><a class="btn" href="https://www.instagram.com/keepsorted/">Follow on Instagram for the launch</a><span>Coming to the App Store</span></div>
+  <div class="go"><a class="btn" href="https://www.instagram.com/keepsorted/" target="_blank" rel="noopener">Follow on Instagram for the launch</a><span>Coming to the App Store</span></div>
 </section>
 <section class="dark" aria-label="Try it: choose a sunset to keep">
   <fieldset class="band" id="band">
     <legend class="vh">Which sunset would you keep?</legend>
-<label><input type="radio" name="keep" value="1" aria-label="Sunset 1, suggested by Sorted" checked><img src="media/sunset-1.jpg" alt="" width="960" height="720"><i aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M2.5 4h11M6 4V2.5h4V4M4 4l.6 9.5h6.8L12 4M6.6 6.5v4.5M9.4 6.5v4.5"/></svg></i><b aria-hidden="true">Keep</b></label>
-<label><input type="radio" name="keep" value="2" aria-label="Sunset 2"><img src="media/sunset-2.jpg" alt="" width="960" height="720"><i aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M2.5 4h11M6 4V2.5h4V4M4 4l.6 9.5h6.8L12 4M6.6 6.5v4.5M9.4 6.5v4.5"/></svg></i><b aria-hidden="true">Keep</b></label>
-<label><input type="radio" name="keep" value="3" aria-label="Sunset 3"><img src="media/sunset-3.jpg" alt="" width="960" height="720"><i aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M2.5 4h11M6 4V2.5h4V4M4 4l.6 9.5h6.8L12 4M6.6 6.5v4.5M9.4 6.5v4.5"/></svg></i><b aria-hidden="true">Keep</b></label>
-<label><input type="radio" name="keep" value="4" aria-label="Sunset 4"><img src="media/sunset-4.jpg" alt="" width="960" height="720"><i aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M2.5 4h11M6 4V2.5h4V4M4 4l.6 9.5h6.8L12 4M6.6 6.5v4.5M9.4 6.5v4.5"/></svg></i><b aria-hidden="true">Keep</b></label>
-<label><input type="radio" name="keep" value="5" aria-label="Sunset 5"><img src="media/sunset-5.jpg" alt="" width="960" height="720"><i aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M2.5 4h11M6 4V2.5h4V4M4 4l.6 9.5h6.8L12 4M6.6 6.5v4.5M9.4 6.5v4.5"/></svg></i><b aria-hidden="true">Keep</b></label>
-<label><input type="radio" name="keep" value="6" aria-label="Sunset 6"><img src="media/sunset-6.jpg" alt="" width="960" height="720"><i aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M2.5 4h11M6 4V2.5h4V4M4 4l.6 9.5h6.8L12 4M6.6 6.5v4.5M9.4 6.5v4.5"/></svg></i><b aria-hidden="true">Keep</b></label>
-<label><input type="radio" name="keep" value="7" aria-label="Sunset 7"><img src="media/sunset-7.jpg" alt="" width="960" height="720"><i aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M2.5 4h11M6 4V2.5h4V4M4 4l.6 9.5h6.8L12 4M6.6 6.5v4.5M9.4 6.5v4.5"/></svg></i><b aria-hidden="true">Keep</b></label>
-<label><input type="radio" name="keep" value="8" aria-label="Sunset 8"><img src="media/sunset-8.jpg" alt="" width="960" height="720"><i aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M2.5 4h11M6 4V2.5h4V4M4 4l.6 9.5h6.8L12 4M6.6 6.5v4.5M9.4 6.5v4.5"/></svg></i><b aria-hidden="true">Keep</b></label>
+<label><input type="radio" name="keep" value="1" aria-label="Sunset 1, suggested by Sorted" checked><img src="media/sunset-1.webp" alt="" width="960" height="720"><i aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M2.5 4h11M6 4V2.5h4V4M4 4l.6 9.5h6.8L12 4M6.6 6.5v4.5M9.4 6.5v4.5"/></svg></i><b aria-hidden="true">Keep</b></label>
+<label><input type="radio" name="keep" value="2" aria-label="Sunset 2"><img src="media/sunset-2.webp" alt="" width="960" height="720"><i aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M2.5 4h11M6 4V2.5h4V4M4 4l.6 9.5h6.8L12 4M6.6 6.5v4.5M9.4 6.5v4.5"/></svg></i><b aria-hidden="true">Keep</b></label>
+<label><input type="radio" name="keep" value="3" aria-label="Sunset 3"><img src="media/sunset-3.webp" alt="" width="960" height="720"><i aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M2.5 4h11M6 4V2.5h4V4M4 4l.6 9.5h6.8L12 4M6.6 6.5v4.5M9.4 6.5v4.5"/></svg></i><b aria-hidden="true">Keep</b></label>
+<label><input type="radio" name="keep" value="4" aria-label="Sunset 4"><img src="media/sunset-4.webp" alt="" width="960" height="720"><i aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M2.5 4h11M6 4V2.5h4V4M4 4l.6 9.5h6.8L12 4M6.6 6.5v4.5M9.4 6.5v4.5"/></svg></i><b aria-hidden="true">Keep</b></label>
+<label><input type="radio" name="keep" value="5" aria-label="Sunset 5"><img src="media/sunset-5.webp" alt="" width="960" height="720"><i aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M2.5 4h11M6 4V2.5h4V4M4 4l.6 9.5h6.8L12 4M6.6 6.5v4.5M9.4 6.5v4.5"/></svg></i><b aria-hidden="true">Keep</b></label>
+<label><input type="radio" name="keep" value="6" aria-label="Sunset 6"><img src="media/sunset-6.webp" alt="" width="960" height="720"><i aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M2.5 4h11M6 4V2.5h4V4M4 4l.6 9.5h6.8L12 4M6.6 6.5v4.5M9.4 6.5v4.5"/></svg></i><b aria-hidden="true">Keep</b></label>
+<label><input type="radio" name="keep" value="7" aria-label="Sunset 7"><img src="media/sunset-7.webp" alt="" width="960" height="720"><i aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M2.5 4h11M6 4V2.5h4V4M4 4l.6 9.5h6.8L12 4M6.6 6.5v4.5M9.4 6.5v4.5"/></svg></i><b aria-hidden="true">Keep</b></label>
+<label><input type="radio" name="keep" value="8" aria-label="Sunset 8"><img src="media/sunset-8.webp" alt="" width="960" height="720"><i aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M2.5 4h11M6 4V2.5h4V4M4 4l.6 9.5h6.8L12 4M6.6 6.5v4.5M9.4 6.5v4.5"/></svg></i><b aria-hidden="true">Keep</b></label>
   </fieldset>
   <div class="result" id="result" hidden><p role="status">Sorted suggests the first one. Tap another if you like it better.</p><button class="btn" type="button">Keep 1, remove 7</button></div>
 </section>
@@ -221,50 +245,50 @@ footer p{margin-top:.75rem}
   <div>
     <h2>Similar photos, side by side</h2>
     <p class="lead">Sorted groups the near-identical ones and puts the best first. Swipe through them, change the choice if you want to, then approve.</p>
-    <dl class="points">
-      <dt>It tells you why</dt><dd>With people in the shot, the clearest faces win, and in a group photo the weakest face counts. A photo you've made a favourite always comes first.</dd>
-      <dt>The easy ones go together</dt><dd>When one photo is clearly ahead, approve all of those groups with one tap. One undo brings them back.</dd>
-      <dt>You can keep none of them</dt><dd>Sometimes all eight can go. Remove the whole group at once.</dd>
-    </dl>
-    <table class="alike"><caption>You decide how alike photos must be:</caption>
+    <div class="folds">
+      <details open><summary>It tells you why</summary><div>With people in the shot, the clearest faces win, and in a group photo the weakest face counts. A photo you've made a favourite always comes first.</div></details>
+      <details><summary>The easy ones go together</summary><div>When one photo is clearly ahead, approve all of those groups with one tap. One undo brings them back.</div></details>
+      <details><summary>You can keep none of them</summary><div>Sometimes all eight can go. Remove the whole group at once.</div></details>
+      <details><summary>You decide how alike photos must be</summary><div><table class="alike"><caption class="vh">How alike photos must be</caption>
       <tr><th scope="row">The same shot only</th><td>taken within 5 seconds</td></tr>
       <tr><th scope="row">Very strict</th><td>within 10 seconds</td></tr>
       <tr><th scope="row">Nearly identical</th><td>within a minute. Sorted starts here</td></tr>
       <tr><th scope="row">Similar photos</th><td>within a minute, with different poses too</td></tr>
-    </table>
+    </table></div></details>
+    </div>
   </div>
-  <div class="show"><div class="phone"><video src="media/phone-similar.mp4" poster="media/phone-similar.jpg" width="640" height="1390" muted loop playsinline preload="none" aria-label="Swiping through eight sunset photos in Sorted, then tapping Keep 1, remove 7"></video><button class="play" type="button" aria-pressed="false" aria-label="Play this video" hidden><svg class="s" viewBox="0 0 18 18" aria-hidden="true"><path d="M4 2l12 7-12 7z"/></svg><svg class="p" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 2h4v14H3zM11 2h4v14h-4z"/></svg></button></div></div>
+  <div class="show"><div class="phone"><video src="media/phone-similar-lite.mp4" poster="media/phone-similar.webp" width="640" height="1390" muted loop playsinline preload="none" controls aria-label="Swiping through eight sunset photos in Sorted, then tapping Keep 1, remove 7"></video><button class="play" type="button" aria-pressed="false" aria-label="Play this video" hidden><svg class="s" viewBox="0 0 18 18" aria-hidden="true"><path d="M4 2l12 7-12 7z"/></svg><svg class="p" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 2h4v14H3zM11 2h4v14h-4z"/></svg></button></div></div>
 </section>
 
 <section class="warm part two flip" id="screenshots">
   <div>
     <h2>Old screenshots, gone in one slide</h2>
     <p class="lead">The boarding pass. The Wi-Fi code. The lemon pasta you never made. Sorted lists them straight away, without a scan.</p>
-    <dl class="points">
-      <dt>The old ones are ready to go</dt><dd>Screenshots from more than 30 days ago come first.</dd>
-      <dt>The rest wait for a second look</dt><dd>Newer ones, favourites and photos of documents are listed apart, so you don't lose a ticket you still need.</dd>
-      <dt>Slide to select</dt><dd>Run a finger across them, as in Photos. One undo takes back the whole slide.</dd>
-    </dl>
+    <div class="folds">
+      <details open><summary>The old ones are ready to go</summary><div>Screenshots from more than 30 days ago come first.</div></details>
+      <details><summary>The rest wait for a second look</summary><div>Newer ones, favourites and photos of documents are listed apart, so you don't lose a ticket you still need.</div></details>
+      <details><summary>Slide to select</summary><div>Run a finger across them, as in Photos. One undo takes back the whole slide.</div></details>
+    </div>
   </div>
-  <div class="show cards"><img src="media/boarding.jpg" alt="" width="480" height="1044" loading="lazy"><img src="media/wifi.jpg" alt="" width="480" height="1044" loading="lazy"><img src="media/pasta.jpg" alt="" width="480" height="1044" loading="lazy"><div class="phone"><video src="media/phone-screenshots.mp4" poster="media/phone-screenshots.jpg" width="640" height="1390" muted loop playsinline preload="none" aria-label="Sliding across six old screenshots in Sorted to select them, then deleting them and confirming"></video><button class="play" type="button" aria-pressed="false" aria-label="Play this video" hidden><svg class="s" viewBox="0 0 18 18" aria-hidden="true"><path d="M4 2l12 7-12 7z"/></svg><svg class="p" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 2h4v14H3zM11 2h4v14h-4z"/></svg></button></div></div>
+  <div class="show cards"><img src="media/boarding.webp" alt="" width="480" height="1044" loading="lazy"><img src="media/wifi.webp" alt="" width="480" height="1044" loading="lazy"><img src="media/pasta.webp" alt="" width="480" height="1044" loading="lazy"><div class="phone"><video src="media/phone-screenshots-lite.mp4" poster="media/phone-screenshots.webp" width="640" height="1390" muted loop playsinline preload="none" controls aria-label="Sliding across six old screenshots in Sorted to select them, then deleting them and confirming"></video><button class="play" type="button" aria-pressed="false" aria-label="Play this video" hidden><svg class="s" viewBox="0 0 18 18" aria-hidden="true"><path d="M4 2l12 7-12 7z"/></svg><svg class="p" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 2h4v14H3zM11 2h4v14h-4z"/></svg></button></div></div>
 </section>
 
 <section class="dark" id="weak">
   <ul class="missed">
-    <li><img src="media/blurry-balloons.jpg" alt="" width="1000" height="750" loading="lazy"><span>Blurry.</span></li>
-    <li><img src="media/dark.jpg" alt="" width="1000" height="750" loading="lazy"><span>Pitch black.</span></li>
-    <li><img src="media/blurry-sunset.jpg" alt="" width="1000" height="750" loading="lazy"><span>Taken while running.</span></li>
+    <li><img src="media/blurry-balloons.webp" alt="" width="1000" height="750" loading="lazy"><span>Blurry.</span></li>
+    <li><img src="media/dark.webp" alt="" width="1000" height="750" loading="lazy"><span>Pitch black.</span></li>
+    <li><img src="media/blurry-sunset.webp" alt="" width="1000" height="750" loading="lazy"><span>Taken while running.</span></li>
   </ul>
   <div class="part two after">
     <div>
       <h2>Clear out the shots that didn't work</h2>
       <p class="lead">Every camera roll has them. Sorted finds the blurry, dark and accidental ones, and you choose what goes.</p>
-      <dl class="points">
-        <dt>People get a second look</dt><dd>A blurry photo of somebody you love isn't always a bad photo. Those are kept apart for you to check.</dd>
-        <dt>No waiting around</dt><dd>Shots appear as they're found, so you can start clearing while Sorted is still looking.</dd>
-      </dl>
+      <div class="folds">
+      <details open><summary>People get a second look</summary><div>A blurry photo of somebody you love isn't always a bad photo. Those are kept apart for you to check.</div></details>
+      <details><summary>No waiting around</summary><div>Shots appear as they're found, so you can start clearing while Sorted is still looking.</div></details>
     </div>
-    <div class="show"><div class="phone"><video src="media/phone-weak.mp4" poster="media/phone-weak.jpg" width="640" height="1390" muted loop playsinline preload="none" aria-label="Sliding across four blurry photos in Sorted to select them, then deleting them and confirming"></video><button class="play" type="button" aria-pressed="false" aria-label="Play this video" hidden><svg class="s" viewBox="0 0 18 18" aria-hidden="true"><path d="M4 2l12 7-12 7z"/></svg><svg class="p" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 2h4v14H3zM11 2h4v14h-4z"/></svg></button></div></div>
+    </div>
+    <div class="show"><div class="phone"><video src="media/phone-weak-lite.mp4" poster="media/phone-weak.webp" width="640" height="1390" muted loop playsinline preload="none" controls aria-label="Sliding across four blurry photos in Sorted to select them, then deleting them and confirming"></video><button class="play" type="button" aria-pressed="false" aria-label="Play this video" hidden><svg class="s" viewBox="0 0 18 18" aria-hidden="true"><path d="M4 2l12 7-12 7z"/></svg><svg class="p" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 2h4v14H3zM11 2h4v14h-4z"/></svg></button></div></div>
   </div>
 </section>
 
@@ -273,29 +297,29 @@ footer p{margin-top:.75rem}
     <div>
       <h2>Your trip, already picked</h2>
       <p class="lead">You came home with hundreds of photos. Sorted finds the trip from their dates and places, then picks a varied set: the best of each moment, without repeats or screenshots.</p>
-      <dl class="points">
-        <dt>Make it yours</dt><dd>Swap a photo for a similar one, star your favourites, or ask Sorted to suggest again.</dd>
-        <dt>Videos too</dt><dd>It finds the best 3 to 6 steady seconds in each video. Trim them if you like.</dd>
-        <dt>Not only trips</dt><dd>Busy days at home, such as a wedding, are found as well. Or choose any dates yourself.</dd>
-        <dt>An album without copies</dt><dd>Put your picks in a new album in Photos. They aren't copied, so they take no extra space.</dd>
-      </dl>
+      <div class="folds">
+      <details open><summary>Make it yours</summary><div>Swap a photo for a similar one, star your favourites, or ask Sorted to suggest again.</div></details>
+      <details><summary>Videos too</summary><div>It finds the best 3 to 6 steady seconds in each video. Trim them if you like.</div></details>
+      <details><summary>Not only trips</summary><div>Busy days at home, such as a wedding, are found as well. Or choose any dates yourself.</div></details>
+      <details><summary>An album without copies</summary><div>Put your picks in a new album in Photos. They aren't copied, so they take no extra space.</div></details>
     </div>
-    <div class="show"><div class="phone"><video src="media/phone-trip.mp4" poster="media/phone-trip.jpg" width="640" height="1390" muted loop playsinline preload="none" aria-label="Opening a three-day trip in Sorted and scrolling through its starred photos"></video><button class="play" type="button" aria-pressed="false" aria-label="Play this video" hidden><svg class="s" viewBox="0 0 18 18" aria-hidden="true"><path d="M4 2l12 7-12 7z"/></svg><svg class="p" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 2h4v14H3zM11 2h4v14h-4z"/></svg></button></div></div>
+    </div>
+    <div class="show"><div class="phone"><video src="media/phone-trip-lite.mp4" poster="media/phone-trip.webp" width="640" height="1390" muted loop playsinline preload="none" controls aria-label="Opening a three-day trip in Sorted and scrolling through its starred photos"></video><button class="play" type="button" aria-pressed="false" aria-label="Play this video" hidden><svg class="s" viewBox="0 0 18 18" aria-hidden="true"><path d="M4 2l12 7-12 7z"/></svg><svg class="p" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 2h4v14H3zM11 2h4v14h-4z"/></svg></button></div></div>
   </div>
 </section>
 
 <section class="paper part shapes" id="shapes">
   <h2>Shaped for posts and stories</h2>
-  <p class="lead">One set, every shape. Crops centre on faces, or on whatever draws the eye.</p>
+  <p class="lead">One set, every shape, ready for a carousel. Crops centre on faces, or on whatever draws the eye.</p>
   <div class="seg" role="radiogroup" aria-label="Shape of the photos">
     <label><input type="radio" name="shape" id="original" checked><span>Original</span></label>
     <label><input type="radio" name="shape" id="post"><span>Post 4:5</span></label>
     <label><input type="radio" name="shape" id="story"><span>Story 9:16</span></label>
   </div>
   <ul class="row" tabindex="0" aria-label="Three photos in the chosen shape">
-<li><img src="media/tent.jpg" alt="A lit tent under the stars" width="800" height="600" loading="lazy"><img class="post" src="media/tent-post.jpg" alt="" width="720" height="900" loading="lazy"><img class="story" src="media/tent-story.jpg" alt="" width="720" height="1280" loading="lazy"></li>
-<li><img src="media/balloons.jpg" alt="Hot air balloons over green hills" width="800" height="600" loading="lazy"><img class="post" src="media/balloons-post.jpg" alt="" width="720" height="900" loading="lazy"><img class="story" src="media/balloons-story.jpg" alt="" width="720" height="1280" loading="lazy"></li>
-<li><img src="media/beach.jpg" alt="Palm trees on a sandy beach" width="800" height="600" loading="lazy"><img class="post" src="media/beach-post.jpg" alt="" width="720" height="900" loading="lazy"><img class="story" src="media/beach-story.jpg" alt="" width="720" height="1280" loading="lazy"></li>
+<li><img src="media/tent.webp" alt="A lit tent under the stars" width="800" height="600" loading="lazy"><img class="post" src="media/tent-post.webp" alt="" width="720" height="900" loading="lazy"><img class="story" src="media/tent-story.webp" alt="" width="720" height="1280" loading="lazy"></li>
+<li><img src="media/balloons.webp" alt="Hot air balloons over green hills" width="800" height="600" loading="lazy"><img class="post" src="media/balloons-post.webp" alt="" width="720" height="900" loading="lazy"><img class="story" src="media/balloons-story.webp" alt="" width="720" height="1280" loading="lazy"></li>
+<li><img src="media/beach.webp" alt="Palm trees on a sandy beach" width="800" height="600" loading="lazy"><img class="post" src="media/beach-post.webp" alt="" width="720" height="900" loading="lazy"><img class="story" src="media/beach-story.webp" alt="" width="720" height="1280" loading="lazy"></li>
   </ul>
   <p class="note">Sorted made these crops. When a crop would cut somebody off, it keeps the whole photo on white instead.</p>
 </section>
@@ -305,15 +329,15 @@ footer p{margin-top:.75rem}
     <div>
       <h2>Then turn it into a reel</h2>
       <p class="lead">Your starred photos and clips become one vertical video, made on your iPhone and saved to Photos or shared.</p>
-      <dl class="points">
-        <dt>Your order, your timing</dt><dd>Move shots, leave some out, and give each one from 1 to 5 seconds. Or pick a calm, medium or quick pace.</dd>
-        <dt>As long as you need</dt><dd>15, 30 or 60 seconds, or long enough to show everything.</dd>
-        <dt>Fade or cut, moving or still</dt><dd>Photos can zoom slowly, and clips can keep their own sound.</dd>
-        <dt>A title in your lettering</dt><dd><span class="letters" role="img" aria-label="Six kinds of lettering: bold, thin, serif, light serif, handwritten and typewriter"><span style="font-family:Helvetica Neue,Helvetica,Arial,sans-serif;font-weight:700">December</span><span style="font-family:Helvetica Neue,Helvetica,Arial,sans-serif;font-weight:300">December</span><span style="font-family:Georgia,serif;font-weight:700">December</span><span style="font-family:Times New Roman,Times,serif">December</span><span style="font-family:Snell Roundhand,cursive;font-weight:700">December</span><span style="font-family:Courier New,Courier,monospace;font-weight:700">December</span></span></dd>
-        <dt>Add the music when you post</dt><dd>Sorted leaves it out, so you can use the songs your app is licensed for.</dd>
-      </dl>
+      <div class="folds">
+      <details open><summary>Your order, your timing</summary><div>Move shots, leave some out, and give each one from 1 to 5 seconds. Or pick a calm, medium or quick pace.</div></details>
+      <details><summary>As long as you need</summary><div>15, 30 or 60 seconds, or long enough to show everything.</div></details>
+      <details><summary>Fade or cut, moving or still</summary><div>Photos can zoom slowly, and clips can keep their own sound.</div></details>
+      <details><summary>A title in your lettering</summary><div><span class="letters" role="img" aria-label="Six kinds of lettering: bold, thin, serif, light serif, handwritten and typewriter"><span style="font-family:Helvetica Neue,Helvetica,Arial,sans-serif;font-weight:700">December</span><span style="font-family:Helvetica Neue,Helvetica,Arial,sans-serif;font-weight:300">December</span><span style="font-family:Georgia,serif;font-weight:700">December</span><span style="font-family:Times New Roman,Times,serif">December</span><span style="font-family:Snell Roundhand,cursive;font-weight:700">December</span><span style="font-family:Courier New,Courier,monospace;font-weight:700">December</span></span></div></details>
+      <details><summary>Add the music when you post</summary><div>Sorted leaves it out, so you can use the songs your app is licensed for.</div></details>
     </div>
-    <div class="show"><div class="film"><video src="media/reel.mp4" poster="media/reel.jpg" width="720" height="1280" muted loop playsinline preload="none" aria-label="A 13-second reel made by Sorted, titled The best of December, with eight photos of a trip"></video><button class="play" type="button" aria-pressed="false" aria-label="Play this video" hidden><svg class="s" viewBox="0 0 18 18" aria-hidden="true"><path d="M4 2l12 7-12 7z"/></svg><svg class="p" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 2h4v14H3zM11 2h4v14h-4z"/></svg></button><p>Sorted made this reel from eight photos.</p></div></div>
+    </div>
+    <div class="show"><div class="film"><video src="media/reel-540.mp4" poster="media/reel.webp" width="720" height="1280" muted loop playsinline preload="none" controls aria-label="A 13-second reel made by Sorted, titled The best of December, with eight photos of a trip"></video><button class="play" type="button" aria-pressed="false" aria-label="Play this video" hidden><svg class="s" viewBox="0 0 18 18" aria-hidden="true"><path d="M4 2l12 7-12 7z"/></svg><svg class="p" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 2h4v14H3zM11 2h4v14h-4z"/></svg></button><p>Sorted made this reel from eight photos.</p></div></div>
   </div>
   <div class="match">
     <h3>Match the pace of a reel you like</h3>
@@ -324,7 +348,7 @@ footer p{margin-top:.75rem}
     </ol>
     <div class="pace" role="img" aria-label="An example: a reel you like has eight shots of different lengths, and your eight photos take the same lengths">
       <p>The reel you like</p><div><span style="--n:12"></span><span style="--n:6"></span><span style="--n:6"></span><span style="--n:18"></span><span style="--n:6"></span><span style="--n:12"></span><span style="--n:6"></span><span style="--n:15"></span></div>
-      <p>Yours</p><div class="yours"><span style="--n:12;--i:url(media/beach.jpg)"></span><span style="--n:6;--i:url(media/forest.jpg)"></span><span style="--n:6;--i:url(media/tent.jpg)"></span><span style="--n:18;--i:url(media/balloons.jpg)"></span><span style="--n:6;--i:url(media/lake.jpg)"></span><span style="--n:12;--i:url(media/city.jpg)"></span><span style="--n:6;--i:url(media/desert.jpg)"></span><span style="--n:15;--i:url(media/sunset-1.jpg)"></span></div>
+      <p>Yours</p><div class="yours"><span style="--n:12;--i:url(media/beach.webp)"></span><span style="--n:6;--i:url(media/forest.webp)"></span><span style="--n:6;--i:url(media/tent.webp)"></span><span style="--n:18;--i:url(media/balloons.webp)"></span><span style="--n:6;--i:url(media/lake.webp)"></span><span style="--n:12;--i:url(media/city.webp)"></span><span style="--n:6;--i:url(media/desert.webp)"></span><span style="--n:15;--i:url(media/sunset-1.webp)"></span></div>
     </div>
     <p class="note">It never copies the other reel's pictures or music. On iOS 27 with Apple Intelligence, Sorted can suggest captions too.</p>
   </div>
@@ -349,11 +373,13 @@ footer p{margin-top:.75rem}
     <li>Leave the app: on iOS 26 or later the scan goes on, and a notification tells you when it's done.</li>
     <li>Undo any step, even a long slide.</li>
     <li>Stop halfway and carry on later from the same place.</li>
+  </ul>
+  <details class="rest"><summary>Four more</summary><ul class="small">
     <li>Zoom right in before you decide.</li>
     <li>See how much space you've freed.</li>
     <li>Name your trips, choose their covers, and hide the ones you'd rather forget.</li>
     <li>Use it in light or dark, and with very large text.</li>
-  </ul>
+  </ul></details>
 </section>
 
 <section class="warm part" id="help">
@@ -375,13 +401,13 @@ footer p{margin-top:.75rem}
   <div>
     <h2>Coming to the App Store</h2>
     <p class="lead">Follow @keepsorted, and you'll see it there first.</p>
-    <div class="go"><a class="btn" href="https://www.instagram.com/keepsorted/">Follow on Instagram</a><a href="https://x.com/keepsorted">Follow on X</a></div>
+    <div class="go"><a class="btn" href="https://www.instagram.com/keepsorted/" target="_blank" rel="noopener">Follow on Instagram</a><a href="https://x.com/keepsorted" target="_blank" rel="noopener">Follow on X</a></div>
   </div>
   <svg viewBox="0 0 420 320" aria-hidden="true"><path d="M10 150a140 140 0 0 1 280 0z" fill="#ff6a2b"/><path d="M130 170a140 140 0 0 0 280 0z" fill="#ffe8d2"/></svg>
 </section>
 </main>
 <footer class="dark">
-  <ul><li><a href="privacy/">Privacy policy</a></li><li><a href="terms/">Terms of use</a></li><li><a href="mailto:hello@clinch.studio">hello@clinch.studio</a></li><li><a href="https://www.instagram.com/keepsorted/">Instagram</a></li><li><a href="https://x.com/keepsorted">X</a></li><li><a href="https://clinch.studio/">Made by Clinch Studio</a></li></ul>
+  <ul><li><a href="privacy/">Privacy policy</a></li><li><a href="terms/">Terms of use</a></li><li><a href="mailto:hello@clinch.studio">hello@clinch.studio</a></li><li><a href="https://www.instagram.com/keepsorted/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://x.com/keepsorted" target="_blank" rel="noopener">X</a></li><li><a href="https://clinch.studio/">Made by Clinch Studio</a></li></ul>
   <p>The photos on this page were drawn for Sorted. &copy; 2026 Manav Garg, trading as Clinch Studio. All rights reserved.</p>
 </footer>
 <script>
@@ -394,10 +420,10 @@ act.addEventListener('click',()=>{done=!done;band.classList.toggle('done',done);
  act.textContent=done?'Put them back':'Keep 1, remove 7';
  say.textContent=done?'One sunset kept, seven removed. In the app, they\u2019d wait in Recently Deleted for up to 30 days.':first;
  if(!done)band.querySelector('input').checked=true});
-/* Videos play while they're on screen, unless you stopped them or asked your device for less motion. */
+/* Videos play while they're on screen, unless you stopped them or asked your device for less motion or less data. */
 const calm=matchMedia('(prefers-reduced-motion:reduce)');
 const set=(b,on)=>{b.setAttribute('aria-pressed',on)};
-document.querySelectorAll('video').forEach(v=>{const b=v.parentElement.querySelector('.play');b.hidden=false;let stopped=calm.matches;
+document.querySelectorAll('video').forEach(v=>{const b=v.parentElement.querySelector('.play');b.hidden=false;v.controls=false;let stopped=calm.matches||!!navigator.connection?.saveData;
  v.addEventListener('play',()=>set(b,true));v.addEventListener('pause',()=>set(b,false));
  b.addEventListener('click',()=>{if(v.paused){stopped=false;v.play()}else{stopped=true;v.pause()}});
  new IntersectionObserver(([e])=>{if(e.isIntersecting&&!stopped)v.play().catch(()=>{});else if(!e.isIntersecting&&!v.paused)v.pause()},{threshold:.35}).observe(v)});
