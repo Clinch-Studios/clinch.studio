@@ -5,6 +5,7 @@
 - Website: https://clinch.studio/
 - Email: hello@clinch.studio
 - Phone and WhatsApp: +91 89582 27240
+- LinkedIn: https://www.linkedin.com/company/clinch-studio/
 - Pricing: every project gets a fixed quote and a written scope after a first call, before any work starts.
 
 ## Who runs Clinch
@@ -45,7 +46,7 @@ Clinch is a design and engineering studio led by Manav Garg, a software engineer
 - [Brainwave Science](https://brainwavescience.com/) (Enterprise and government): The corporate site of a security technology company that sells to governments and large businesses.
 - [Basil Health](https://basilhealth.ai/) (Product launch and preorders): A launch site for an EEG wellness headset, built to take preorders and waitlist sign-ups before release.
 - [5th World](https://5thworld.com/) (Land and building projects): The site of a company that designs, builds and runs regenerative farms and food systems, from first idea to first harvest.
-- [Sorted](https://clinch.studio/sorted/) (iPhone app, Clinch's own product): Clinch's own iPhone app, not client work. It finds near-identical photos and suggests the best one, lists old screenshots and blurry shots, and picks a varied set from a trip to make carousels and reels. All the AI runs on the iPhone. No account, no server and no tracking. Built with Swift and SwiftUI. Coming to the App Store. [Privacy policy](https://clinch.studio/sorted/privacy/), [terms](https://clinch.studio/sorted/terms/).
+- [Sorted](https://clinch.studio/sorted/) (iPhone app, Clinch's own product): Clinch's own iPhone app, not client work. It finds near-identical photos and suggests the best one, lists old screenshots and blurry shots, and picks a varied set from a trip to make carousels and reels. All the AI runs on the iPhone. No account, no server and no tracking. Built with Swift and SwiftUI. Coming to the App Store. [Privacy policy](https://clinch.studio/sorted/privacy/), [terms](https://clinch.studio/sorted/terms/). Follow Sorted on [Instagram](https://www.instagram.com/keepsorted/) and [X](https://x.com/keepsorted).
 
 ## Services
 ### Strategy & brand
