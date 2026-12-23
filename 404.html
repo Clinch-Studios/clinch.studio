@@ -5,40 +5,59 @@
 <script>try{const t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch{}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Page not found | Clinch</title>
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#080f2b" media="(prefers-color-scheme: dark)">
 <meta name="robots" content="noindex">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 @font-face{font-family:Archivo;src:url(/fonts/archivo-latin.woff2) format("woff2");font-weight:300 800;font-stretch:62% 125%;font-display:swap}
 :root{color-scheme:light dark;
-  --grid:light-dark(rgba(35,64,216,.08),rgba(147,168,255,.10));
-  --glow:light-dark(#e6ecff,#172463);
-  --paper:light-dark(#ffffff,#0c1433);
-  --ink:light-dark(#161a22,#e9edff);
-  --soft:light-dark(#575d69,#aab4dc);
-  --cobalt:light-dark(#2340d8,#93a8ff);
-  --field:light-dark(#2340d8,#1b2c9c);
-  --concrete:light-dark(#ecebe7,#131d48);
-  --rule:light-dark(#d6d4ce,#28376f);
-  --sky:light-dark(#e3e9ff,#1a2763)}
+  --grid:light-dark(rgba(35,64,216,.09),rgba(157,176,255,.09));
+  --paper:light-dark(#ffffff,#080f2b);
+  --ink:light-dark(#10163a,#eef1ff);
+  --soft:light-dark(#4d5675,#adb8e3);
+  --cobalt:light-dark(#2340d8,#9db0ff);
+  --field:light-dark(#2340d8,#3450f0);
+  --field2:light-dark(#1a2fb0,#2238c4);
+  --concrete:light-dark(#e6ecff,#0e1742);
+  --concrete2:light-dark(#f5f7ff,#0a1233);
+  --rule:light-dark(#d0d8f2,#27346f);
+  --sky:light-dark(#dfe7ff,#1b2968);
+  --mist:light-dark(#f1f4ff,#131d4c);
+  --cast:light-dark(rgba(35,64,216,.16),rgba(76,104,255,.26));
+  --lamp:#ffc76b;
+  --wash:linear-gradient(100deg,light-dark(#2f4ff0,#3f5bf6),var(--field) 45%,var(--field2))}
+@media(color-gamut:p3){:root{
+  --cobalt:light-dark(color(display-p3 .17 .25 .84),color(display-p3 .64 .69 1));
+  --field:light-dark(color(display-p3 .17 .25 .84),color(display-p3 .24 .32 .93));
+  --field2:light-dark(color(display-p3 .12 .18 .68),color(display-p3 .16 .22 .76));
+  --lamp:color(display-p3 1 .79 .45)}}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;min-height:100vh;display:grid;grid-template-rows:auto 1fr;background:linear-gradient(var(--grid) 1px,transparent 1px) 0 0/44px 44px,linear-gradient(90deg,var(--grid) 1px,transparent 1px) 0 0/44px 44px,var(--paper);color:var(--ink);font:400 17px/1.6 Archivo,"Helvetica Neue",Arial,sans-serif}
+body{margin:0;min-height:100vh;display:grid;grid-template-rows:auto 1fr;background:linear-gradient(var(--grid) 1px,transparent 1px) 0 0/44px 44px,linear-gradient(90deg,var(--grid) 1px,transparent 1px) 0 0/44px 44px,radial-gradient(ellipse 60% 70% at 78% 30%,light-dark(#b9c8ff,#2a44cf),transparent 74%),linear-gradient(var(--sky),var(--paper));color:var(--ink);font:400 17px/1.6 Archivo,"Helvetica Neue",Arial,sans-serif}
 header{background:var(--paper);border-bottom:2px solid var(--ink);padding:0 max(5vw,16px)}
 .mark{display:inline-flex;align-items:center;gap:12px;min-height:64px;padding-right:22px;border-right:2px solid var(--ink);color:inherit;text-decoration:none;font-weight:800;font-stretch:125%;font-size:21px}
 .mark svg{width:28px;height:28px}
 main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px;align-items:center;width:100%;max-width:calc(1240px + 2*max(5vw,16px));margin:0 auto;padding:48px max(5vw,16px)}
-h1{margin:0;font-size:clamp(38px,5.4vw,66px);font-stretch:125%;font-weight:700;line-height:1.04;letter-spacing:-.015em;text-wrap:balance}
+h1{margin:0;font-size:clamp(38px,5.4vw,66px);font-stretch:125%;font-weight:700;line-height:1.09;letter-spacing:-.015em;text-wrap:balance}
 p{margin:20px 0 28px;font-size:19px;color:var(--soft);max-width:40ch}
 .row{display:flex;flex-wrap:wrap;gap:12px}
 .plot{width:100%;height:auto}.plot path{fill:none;stroke:var(--cobalt);stroke-width:2}
 :focus-visible{outline:3px solid var(--cobalt);outline-offset:3px}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;font:600 16px Archivo,sans-serif;font-stretch:112%;text-decoration:none;border:2px solid var(--ink);color:var(--ink);background:none;cursor:pointer}
-.btn.go{background:var(--field);border-color:var(--field);color:#fff}
-.btn.go:hover{background:light-dark(#1a32b8,#2236b8)}
-.btn:not(.go):not(.lite):hover{background:var(--sky)}
+.btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;font:600 16px Archivo,sans-serif;font-stretch:112%;text-decoration:none;border:2px solid var(--ink);color:var(--ink);background:linear-gradient(var(--ink),var(--ink)) 0 100%/100% 0 no-repeat;cursor:pointer;transition:background-size .28s cubic-bezier(.2,.8,.2,1),color .18s,border-color .18s,translate .12s}
+.btn::after{content:"";position:absolute;inset:-3px;pointer-events:none;opacity:0;--c:var(--mark,var(--cobalt));background:
+  linear-gradient(var(--c) 0 0) 0 0/10px 2px,linear-gradient(var(--c) 0 0) 0 0/2px 10px,linear-gradient(var(--c) 0 0) 100% 0/10px 2px,linear-gradient(var(--c) 0 0) 100% 0/2px 10px,
+  linear-gradient(var(--c) 0 0) 0 100%/10px 2px,linear-gradient(var(--c) 0 0) 0 100%/2px 10px,linear-gradient(var(--c) 0 0) 100% 100%/10px 2px,linear-gradient(var(--c) 0 0) 100% 100%/2px 10px;background-repeat:no-repeat;transition:inset .28s cubic-bezier(.2,1.3,.4,1),opacity .15s}
+@media(hover:hover){.btn:hover::after{inset:-8px;opacity:1}.btn:not(.go,.lite,.wa,.hold):hover{background-size:100% 100%;color:var(--paper)}}
+.btn:active{translate:0 2px}
+.btn.go{background:var(--wash) 0 0/220% 100%;border-color:var(--field);color:#fff;transition:background-position .45s cubic-bezier(.2,.8,.2,1),translate .12s}
+@media(hover:hover){.btn.go:hover{background-position:100% 0}}
+.btn.go::before{content:"";width:9px;height:9px;flex:none;background:var(--lamp)}
+::selection{background:var(--lamp);color:#10163a}
+@media(prefers-reduced-motion:reduce){.btn,.btn::after,.btn.go{transition:none}}
 
-@media(max-width:760px){main{grid-template-columns:minmax(0,1fr);align-content:center}}
+@media(max-width:760px){:root{--soft:light-dark(#4d5675,#ccd4fb)}main{grid-template-columns:minmax(0,1fr);align-content:center}}
 </style>
 </head>
 <body>
