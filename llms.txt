@@ -9,7 +9,7 @@
 
 ## Who runs Clinch
 
-Manav Garg, a software engineer in Delhi with nearly six years of building systems that run in production: the backend and Terminal for Issuant, DeFi vaults and a token launch for Token Metrics, and the websites around them. He also designs and builds his own iPhone app, Sorted, which is coming to the App Store. Clients deal with him directly, from the first call to launch and after.
+Manav Garg, a software engineer in Delhi with nearly six years of building systems that run in production: the backend and Terminal for Issuant, DeFi vaults and a token launch for Token Metrics, and the websites around them. Clinch also designs and builds its own iPhone app, Sorted, which is coming to the App Store. Clients deal with Clinch directly, from the first call to launch and after.
 
 ## What Clinch builds
 
@@ -25,7 +25,7 @@ Manav Garg, a software engineer in Delhi with nearly six years of building syste
 - iPhone, iPad and Mac apps: Native apps, for when you need the camera, photos, notifications, offline use or a place on the App Store
 - Client portals: Secure logins for documents, reports, statements and onboarding
 - Integrations and automation: Your CRM, payments, email and spreadsheets connected, so work moves without copy and paste
-- Blockchain and tokenization: Smart contracts, wallets and tokenized assets, from an engineer who builds them in production
+- Blockchain and tokenization: Smart contracts, wallets and tokenized assets, from a studio that builds them in production
 - AI features: Assistants that answer from your own content, and AI steps inside the workflows you already have
 
 ### Growth
@@ -109,7 +109,7 @@ The timeline is agreed in the written scope, step by step. From the build stage 
 Websites run on Next.js, WordPress or Webflow, depending on who will edit them. Web apps use Next.js, Node.js and PostgreSQL, hosted on Vercel, AWS or Cloudflare. iPhone, iPad and Mac apps are built in Xcode with Swift and SwiftUI. You agree the choice before the build starts.
 
 ### Do you build mobile apps?
-Yes, for iPhone and iPad, and for Mac too. You try test builds through TestFlight, then the app goes to App Store review. My own iPhone app, Sorted, is coming to the App Store.
+Yes, for iPhone and iPad, and for Mac too. You try test builds through TestFlight, then the app goes to App Store review. Our own iPhone app, Sorted, is coming to the App Store.
 
 ### Do I need an app or a website?
 Start with a website or a web app, unless you need the camera, photos, notifications, offline use or a place on the App Store. If you need one of those, an app is worth it.
