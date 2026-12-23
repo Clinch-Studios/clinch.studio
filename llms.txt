@@ -9,7 +9,11 @@
 
 ## Who runs Clinch
 
-Manav Garg, a software engineer in Delhi with nearly six years of building systems that run in production: the backend and Terminal for Issuant, DeFi vaults and a token launch for Token Metrics, and the websites around them. Clinch also designs and builds its own iPhone app, Sorted, which is coming to the App Store. Clients deal with Clinch directly, from the first call to launch and after.
+Clinch is a design and engineering studio led by Manav Garg, a software engineer with nearly six years of building systems that run in production. Clients deal with Clinch directly, from the first call to launch and after.
+
+- In production: The backend and Terminal for Issuant, DeFi vaults and a token launch for Token Metrics, and the websites around them
+- Our own product: Sorted, an iPhone app coming to the App Store
+- Where we work: From Delhi, remotely with clients wherever they are
 
 ## What Clinch builds
 

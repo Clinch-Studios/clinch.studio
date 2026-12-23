@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>try{const t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch{}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found | Clinch</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Archivo;src:url(/fonts/archivo-latin.woff2) format("woff2");font-weight:300 800;font-stretch:62% 125%;font-display:swap}
+:root{color-scheme:light dark;
+  --grid:light-dark(rgba(35,64,216,.08),rgba(147,168,255,.10));
+  --glow:light-dark(#e6ecff,#172463);
+  --paper:light-dark(#ffffff,#0c1433);
+  --ink:light-dark(#161a22,#e9edff);
+  --soft:light-dark(#575d69,#aab4dc);
+  --cobalt:light-dark(#2340d8,#93a8ff);
+  --field:light-dark(#2340d8,#1b2c9c);
+  --concrete:light-dark(#ecebe7,#131d48);
+  --rule:light-dark(#d6d4ce,#28376f);
+  --sky:light-dark(#e3e9ff,#1a2763)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100vh;display:grid;grid-template-rows:auto 1fr;background:linear-gradient(var(--grid) 1px,transparent 1px) 0 0/44px 44px,linear-gradient(90deg,var(--grid) 1px,transparent 1px) 0 0/44px 44px,var(--paper);color:var(--ink);font:400 17px/1.6 Archivo,"Helvetica Neue",Arial,sans-serif}
+header{background:var(--paper);border-bottom:2px solid var(--ink);padding:0 max(5vw,16px)}
+.mark{display:inline-flex;align-items:center;gap:12px;min-height:64px;padding-right:22px;border-right:2px solid var(--ink);color:inherit;text-decoration:none;font-weight:800;font-stretch:125%;font-size:21px}
+.mark svg{width:28px;height:28px}
+main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px;align-items:center;width:100%;max-width:calc(1240px + 2*max(5vw,16px));margin:0 auto;padding:48px max(5vw,16px)}
+h1{margin:0;font-size:clamp(38px,5.4vw,66px);font-stretch:125%;font-weight:700;line-height:1.04;letter-spacing:-.015em;text-wrap:balance}
+p{margin:20px 0 28px;font-size:19px;color:var(--soft);max-width:40ch}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.plot{width:100%;height:auto}.plot path{fill:none;stroke:var(--cobalt);stroke-width:2}
+:focus-visible{outline:3px solid var(--cobalt);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;font:600 16px Archivo,sans-serif;font-stretch:112%;text-decoration:none;border:2px solid var(--ink);color:var(--ink);background:none;cursor:pointer}
+.btn.go{background:var(--field);border-color:var(--field);color:#fff}
+.btn.go:hover{background:light-dark(#1a32b8,#2236b8)}
+.btn:not(.go):not(.lite):hover{background:var(--sky)}
+
+@media(max-width:760px){main{grid-template-columns:minmax(0,1fr);align-content:center}}
+</style>
+</head>
+<body>
+<header><a class="mark" href="/" aria-label="Clinch, home"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M23 4H5v20h18" fill="none" stroke="currentColor" stroke-width="3.2"/><rect x="11" y="9.5" width="9" height="9" fill="currentColor"/></svg>Clinch</a></header>
+<main><div><h1>There's nothing built here.</h1><p>The page may have moved, or the address has a typo in it.</p><div class="row"><a class="btn go" href="/">Go to the home page</a><a class="btn" href="/#contact">Contact us</a></div></div>
+<svg class="plot" viewBox="0 0 480 360" aria-hidden="true"><path d="M20 320h440"/><path d="M20 332h440M20 344h440" stroke-dasharray="4 8" opacity=".55"/><path d="M130 320V60h220v260M110 60h260M170 60V36h140v24M210 320v-60h60v60M130 150h220M130 230h220" stroke-dasharray="10 8"/><path d="M122 312l16 16M138 312l-16 16M342 312l16 16M358 312l-16 16"/></svg></main>
+</body>
+</html>
