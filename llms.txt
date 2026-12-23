@@ -1,6 +1,6 @@
 # Clinch
 
-> Clinch is a design and engineering studio for growing businesses, run by Manav Garg in Delhi, India, working with clients anywhere. It designs and builds websites, web apps, client portals, automation and blockchain products, then helps people find them through SEO, GEO for AI search, blogs and newsletters.
+> Clinch is a design and engineering studio for growing businesses, run by Manav Garg in Delhi, India, working with clients anywhere. It designs and builds websites, web apps, iPhone, iPad and Mac apps, client portals, automation and blockchain products, then helps people find them through SEO, GEO for AI search, blogs and newsletters.
 
 - Website: https://clinch.studio/
 - Email: hello@clinch.studio
@@ -9,7 +9,7 @@
 
 ## Who runs Clinch
 
-Manav Garg, a software engineer in Delhi with nearly six years of building systems that run in production: the backend and Terminal for Issuant, DeFi vaults and a token launch for Token Metrics, and the websites around them. Clients deal with him directly, from the first call to launch and after.
+Manav Garg, a software engineer in Delhi with nearly six years of building systems that run in production: the backend and Terminal for Issuant, DeFi vaults and a token launch for Token Metrics, and the websites around them. He also designs and builds his own iPhone app, Sorted, which is coming to the App Store. Clients deal with him directly, from the first call to launch and after.
 
 ## What Clinch builds
 
@@ -22,6 +22,7 @@ Manav Garg, a software engineer in Delhi with nearly six years of building syste
 
 ### Software
 - Web apps and dashboards: Custom tools for your customers or your team, from booking systems to internal dashboards
+- iPhone, iPad and Mac apps: Native apps, for when you need the camera, photos, notifications, offline use or a place on the App Store
 - Client portals: Secure logins for documents, reports, statements and onboarding
 - Integrations and automation: Your CRM, payments, email and spreadsheets connected, so work moves without copy and paste
 - Blockchain and tokenization: Smart contracts, wallets and tokenized assets, from an engineer who builds them in production
@@ -40,6 +41,7 @@ Manav Garg, a software engineer in Delhi with nearly six years of building syste
 - [Brainwave Science](https://brainwavescience.com/) (Enterprise and government): The corporate site of a security technology company that sells to governments and large businesses.
 - [Basil Health](https://basilhealth.ai/) (Product launch and preorders): A launch site for an EEG wellness headset, built to take preorders and waitlist sign-ups before release.
 - [5th World](https://5thworld.com/) (Land and building projects): The site of a company that designs, builds and runs regenerative farms and food systems, from first idea to first harvest.
+- [Sorted](https://clinch.studio/sorted/) (iPhone app, Clinch's own product): Clinch's own iPhone app, not client work. It finds near-identical photos and suggests the best one, lists old screenshots and blurry shots, and picks a varied set from a trip to make carousels and reels. All the AI runs on the iPhone. No account, no server and no tracking. Built with Swift and SwiftUI. Coming to the App Store. [Privacy policy](https://clinch.studio/sorted/privacy/), [terms](https://clinch.studio/sorted/terms/).
 
 ## Services
 ### Strategy & brand
@@ -52,6 +54,8 @@ Manav Garg, a software engineer in Delhi with nearly six years of building syste
 - Website design and build: Custom design on Next.js, WordPress or Webflow. Fast, accessible and easy for your team to edit.
 - Redesign and migration: Moving an old site to a new one with every old address redirected, to protect the search rankings you already have.
 - Web apps and dashboards: Custom tools for customers or staff, with logins, roles and the data you need.
+- App design and build: iPhone, iPad and Mac apps in Swift and SwiftUI, designed around what your customers or team need to do.
+- App Store launch: The store page, screenshots, privacy answers, beta testing with TestFlight, and Apple's review.
 - Client portals: Logins, document rooms, statements, onboarding and KYC.
 - Online stores: Catalogues, checkout and payments, with orders and stock in one place.
 - Blockchain and tokenization: Smart contracts, wallets and token offerings on Ethereum and other chains.
@@ -82,6 +86,7 @@ Manav Garg, a software engineer in Delhi with nearly six years of building syste
 
 ### Run
 - Hosting and care plans: Managed hosting, backups, uptime monitoring and updates.
+- App updates: Your app checked and updated for new iOS versions.
 - Content updates: New products, team changes and page edits handled on request.
 - Monthly reports: What changed, what ranked, and how many enquiries came in.
 - Training: A walkthrough so your team can edit the site with confidence.
@@ -89,19 +94,28 @@ Manav Garg, a software engineer in Delhi with nearly six years of building syste
 ## How a project runs
 1. Discover: A call about your customers, your offer and your competitors. You get a written scope and a fixed quote.
 2. Design: A site map or app flow, then designs of the key screens in your brand, reviewed together.
-3. Build: Development on a private preview link you can click through, with real content and working features.
-4. Launch: Speed, SEO, accessibility and security checks, redirects from any old site, analytics set up, then live.
+3. Build: Development on a private preview link you can click through, with real content and working features. For iPhone, iPad and Mac apps, test builds through TestFlight.
+4. Launch: Speed, SEO, accessibility and security checks, redirects from any old site, analytics set up, then live. iPhone, iPad and Mac apps go through App Store review first.
 5. Grow: Optional monthly SEO, GEO, content and care, with a short report each month.
 
 ## Questions clients ask
 ### How much does a project cost?
-Every project gets a fixed quote after a first call, based on the pages, features and integrations it needs. You see the full price in a written scope before any work starts.
+Every project gets a fixed quote after a first call, based on the pages or screens, features and integrations it needs. You see the full price in a written scope before any work starts.
 
 ### How long does a project take?
-The timeline is agreed in the written scope, step by step. From the build stage on you can follow progress on a private preview link.
+The timeline is agreed in the written scope, step by step. From the build stage on you can follow progress on a private preview link, or through TestFlight for iPhone, iPad and Mac apps.
 
 ### What will it be built with?
-Websites run on Next.js, WordPress or Webflow, depending on who will edit them. Apps use Next.js, Node.js and PostgreSQL, hosted on Vercel, AWS or Cloudflare. You agree the choice before the build starts.
+Websites run on Next.js, WordPress or Webflow, depending on who will edit them. Web apps use Next.js, Node.js and PostgreSQL, hosted on Vercel, AWS or Cloudflare. iPhone, iPad and Mac apps are built in Xcode with Swift and SwiftUI. You agree the choice before the build starts.
+
+### Do you build mobile apps?
+Yes, for iPhone and iPad, and for Mac too. You try test builds through TestFlight, then the app goes to App Store review. My own iPhone app, Sorted, is coming to the App Store.
+
+### Do I need an app or a website?
+Start with a website or a web app, unless you need the camera, photos, notifications, offline use or a place on the App Store. If you need one of those, an app is worth it.
+
+### Who owns the app and the App Store account?
+You do. The app is published under your own Apple account, so it stays in your name.
 
 ### Can my team update the site after launch?
 Yes. Your team gets an editor for pages, products and articles, and a walkthrough so they can make changes without a developer.
@@ -116,7 +130,7 @@ GEO (generative engine optimization) makes your content easy for AI assistants s
 Yes. For finance, health and other regulated fields, disclosures, an approval step before anything is published, and archived page versions can be set up so your compliance team signs off content.
 
 ### What kinds of businesses do you work with?
-Any business that is growing and needs its website or software to keep up. Recent work covers private offerings, investment research, security technology, health and agriculture.
+Any business that is growing and needs its website, app or software to keep up. Recent work covers private offerings, investment research, security technology, health and agriculture.
 
 ### What do you need from me to start?
 A few lines on what you do, who it is for and what you need built or fixed. For a redesign, access to your current site and domain as well.
