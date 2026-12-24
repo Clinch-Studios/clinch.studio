@@ -1,6 +1,6 @@
 # Clinch
 
-> Clinch is a design and engineering studio for growing businesses, run by Manav Garg in Delhi, India, working with clients anywhere. It designs and builds websites, web apps, iPhone, iPad and Mac apps, client portals, automation and blockchain products, then helps people find them through SEO, GEO for AI search, blogs and newsletters.
+> Clinch is a design and engineering studio for growing businesses, run by Manav Garg in India, working with clients anywhere. It designs and builds websites, web apps, iPhone, iPad and Mac apps, client portals, automation and blockchain products, then helps people find them through SEO, GEO for AI search, blogs and newsletters.
 
 - Website: https://clinch.studio/
 - Email: hello@clinch.studio
@@ -14,7 +14,7 @@ Clinch is a design and engineering studio led by Manav Garg, a software engineer
 
 - In production: The backend and Terminal for Issuant, DeFi vaults and a token launch for Token Metrics, and the websites around them
 - Our own product: Sorted, an iPhone app coming to the App Store
-- Where we work: From Delhi, remotely with clients wherever they are
+- Where we work: From India, remotely with clients wherever they are
 
 ## What Clinch builds
 
