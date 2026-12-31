@@ -12,7 +12,7 @@
 Clinch is a design and engineering studio led by Manav Garg, a software engineer with nearly six years of building systems that run in production. Clients deal with Clinch directly, from the first call to launch and after.
 
 - In production: The backend and Terminal for Issuant, DeFi vaults and a token launch for Token Metrics, and the websites around them
-- Our own product: Sorted, a photo app for iPhone, on the App Store
+- Our own product: Sorted: Photo Cleaner & Recap, a photo app for iPhone, on the App Store
 - Where we work: Remotely, with clients wherever they are
 
 ## What Clinch builds
@@ -45,7 +45,7 @@ Clinch is a design and engineering studio led by Manav Garg, a software engineer
 - [Brainwave Science](https://brainwavescience.com/) (Enterprise and government): The corporate site of a security technology company that sells to governments and large businesses.
 - [Basil Health](https://basilhealth.ai/) (Product launch and preorders): A launch site for an EEG wellness headset, built to take preorders and waitlist sign-ups before release.
 - [5th World](https://5thworld.com/) (Land and building projects): The site of a company that designs, builds and runs regenerative farms and food systems, from first idea to first harvest.
-- [Sorted](https://clinch.studio/sorted/) (iPhone app, Clinch's own product): Clinch's own iPhone app, not client work. It shows near-identical photos together and marks the best one, puts old screenshots and blurry, dark or blank shots into groups, finds the photos you're not in, and picks a varied set from a trip to make carousels and reels. Reels can be edited shot by shot, or matched to the timing and lettering of a reel you like. Faces are compared only on the iPhone, and only if you start it. All the AI runs on the iPhone. No account and no ads. Built with Swift and SwiftUI. Free on the [App Store](https://apps.apple.com/app/id6851717671), for iPhone with iOS 18 or later, in the European Union too. [Privacy policy](https://clinch.studio/sorted/privacy/), [terms](https://clinch.studio/sorted/terms/). Follow Sorted on [Instagram](https://www.instagram.com/keep_sorted/) and [X](https://x.com/keep_sorted).
+- [Sorted: Photo Cleaner & Recap](https://clinch.studio/sorted/) (iPhone app, Clinch's own product): Clinch's own iPhone app, not client work. It shows near-identical photos together and marks the best one, puts old screenshots and blurry, dark or blank shots into groups, finds the photos you're not in, and picks a varied set from a trip to make carousels and reels. It also makes a 2026 recap in one reel, until 31 January 2027. Reels can be edited shot by shot, or matched to the timing and lettering of a reel you like. Faces are compared only on the iPhone, and only if you start it. All the AI runs on the iPhone. No account and no ads. Built with Swift and SwiftUI. Free on the [App Store](https://apps.apple.com/app/id6851717671), for iPhone with iOS 18 or later, in the European Union too. [Privacy policy](https://clinch.studio/sorted/privacy/), [terms](https://clinch.studio/sorted/terms/). Follow Sorted on [Instagram](https://www.instagram.com/keep_sorted/), [X](https://x.com/keep_sorted) and [YouTube](https://www.youtube.com/@Keep_Sorted).
 
 ## Services
 ### Strategy & brand
